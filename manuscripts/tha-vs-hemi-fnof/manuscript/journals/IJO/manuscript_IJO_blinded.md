@@ -12,7 +12,7 @@
 
 **Conclusions:** Uncemented THA was followed by a slightly higher early HHS than cemented HA, with longer surgery and more bleeding. The difference was smaller than the 10-point threshold used in a trial in this age group. The THA group was fitter at baseline and fixation differed, so the difference cannot confidently be attributed to the type of arthroplasty.
 
-**Level of evidence:** II (prospective comparative study).
+**Level of evidence:** II.
 
 **Keywords:** femoral neck fractures; arthroplasty, replacement, hip; hemiarthroplasty; recovery of function; treatment outcome; India
 

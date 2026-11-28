@@ -5,7 +5,7 @@ manuscript/refs.json (every entry verified against PubMed or the publisher's DOI
 
 Run: python3 manuscripts/tha-vs-hemi-fnof/manuscript/build.py [--keep-queries]
 Outputs (manuscript/out/): manuscript.md, sections/*.md (numbered, one per section), and with pandoc
-manuscript_blinded.docx. By default the bold [AQ..] author-query markers stay in the text; they must
+manuscript_base.docx. By default the bold [AQ..] author-query markers stay in the text; they must
 be resolved and removed before submission.
 """
 import json
@@ -79,8 +79,8 @@ print(f"open author queries in text: {sorted(set(re.findall(r'AQ\d+', full)), ke
 
 try:
     subprocess.run(["pandoc", os.path.join(OUT, "manuscript.md"), "-o",
-                    os.path.join(OUT, "manuscript_blinded.docx"),
+                    os.path.join(OUT, "manuscript_base.docx"),
                     "--from", "markdown+pipe_tables+superscript", "--resource-path", HERE], check=True)
-    print("wrote manuscript_blinded.docx")
+    print("wrote manuscript_base.docx")
 except (FileNotFoundError, subprocess.CalledProcessError) as exc:
     print("pandoc step skipped:", exc)

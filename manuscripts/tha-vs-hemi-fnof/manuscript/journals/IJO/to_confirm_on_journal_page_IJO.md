@@ -6,7 +6,7 @@ Status: the journal's submission-guidelines page could not be read (it returns o
 |---|---|---|---|
 | 1 | Article type for a prospective comparative study | "Original article" | |
 | 2 | Main-text word limit | Main text about 2,998 words | |
-| 3 | Abstract word limit and headings | 245 words; Background / Methods / Results / Conclusions | |
+| 3 | Abstract word limit and headings | 245 words, or 249 with the level-of-evidence line; Background / Methods / Results / Conclusions | |
 | 4 | Number of keywords | 6 | |
 | 5 | Limits on references, tables, figures and authors | 28 references; 3 tables; 2 figures; 2 named authors (list to be completed, AQ15) | |
 | 6 | Citation and reference-list style | Numbered, square brackets, six authors then et al. | |

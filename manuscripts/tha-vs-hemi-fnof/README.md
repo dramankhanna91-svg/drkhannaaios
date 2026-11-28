@@ -20,7 +20,7 @@ Target journals chosen by the authors: Indian Journal of Orthopaedics, Malaysian
 | `analysis/figures.py`, `figures/` | Figures 1 and 2 at 600 dpi (PNG and TIFF). |
 | `literature/A1…A4_*.md` | PubMed-verified reference extracts, evidence synthesis, journal scouting. |
 | `manuscript/src/*.md`, `refs.json`, `build.py` | Manuscript sources with `[@key]` citations; the build numbers them and writes `out/`. |
-| `manuscript/out/` | `manuscript.md`, `manuscript_blinded.docx`, numbered sections. |
+| `manuscript/out/` | `manuscript.md`, `manuscript_base.docx` (the base .docx names the ethics committee; submit the journal-specific blinded files in `manuscript/journals/` instead), numbered sections. |
 | `manuscript/reviews/R1…R6_*.md` | First-round peer reviews and audits (first draft). |
 | `manuscript/reviews/R7…R11_*.md` | Second-round checks of the revised draft: verification review, number audit, refreshed STROBE checklist, copy-edit, document-versus-repository diff. |
 | `manuscript/submission/` | Title page, cover letter, author queries. |
