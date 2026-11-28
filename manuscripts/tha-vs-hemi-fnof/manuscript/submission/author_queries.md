@@ -47,4 +47,4 @@ remain open (Part 1). Part 2 lists the queries that were answered or resolved.
 - All study numbers in the draft now come from the master chart, not from the thesis tables (see AQ26).
 - The thesis literature table mislabels studies (for example "Blomfeldt" for Hedbeck 2011) and gives impossible recruitment dates; it was not used. All references were re-verified against PubMed.
 - Reference 17 (Garden 1961) is not indexed in PubMed. Its DOI resolves to the publisher's site; check volume and pages against that page at proof stage.
-- Level of evidence is given as II (prospective comparative study). If AQ1 or AQ3 shows that part of the cohort was assembled retrospectively, change it to III.
+- Level of evidence is now given as III (comparative cohort study, partly retrospective), following the answer to AQ1.
