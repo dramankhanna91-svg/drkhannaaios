@@ -16,7 +16,7 @@
 
 **Corresponding author [AQ15]:** Name; postal address; e-mail; telephone
 
-**Word count:** abstract 299; main text 2,998. **Tables:** 3. **Figures:** 2 (3 if radiographs are supplied). **References:** 28.
+**Word count:** abstract 299; main text 3,000. **Tables:** 3. **Figures:** 2 (3 if radiographs are supplied). **References:** 28.
 
 **Level of evidence:** II
 

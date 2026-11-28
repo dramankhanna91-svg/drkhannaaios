@@ -6,7 +6,7 @@ In this cohort of patients aged 55 to 70 years, the Harris Hip Score was higher 
 
 The size of the difference resembles that in older randomised trials. A 2012 meta-analysis of eight trials, which predates the HEALTH trial, reported weighted mean Harris Hip Scores of 81 after THA and 77 after HA [@burgers2012]. A later meta-analysis of 25 trials found no difference within six months, and a difference only between one and five years [@tang2020].
 
-Among Indian studies of similar size, Sonaje et al. randomised 42 patients and found modified Harris Hip Scores of 88.0 and 83.9 at two years, a difference that was not statistically significant [@sonaje2018]. Prasad et al. compared the same combination as we did, uncemented THA and cemented bipolar HA, in 40 randomised patients. Scores were higher after THA at three months but not significantly different at six or twelve months [@prasad2025].
+Among Indian studies of similar size, Sonaje et al. randomised 42 patients and found modified Harris Hip Scores of 88.0 and 83.9 at two years, a non-significant difference [@sonaje2018]. Prasad et al. compared the same combination as we did, uncemented THA and cemented bipolar HA, in 40 randomised patients. Scores were higher after THA at three months but not significantly different at six or twelve months [@prasad2025].
 
 The extra operating time and blood loss with THA are typical: pooled estimates are 20 minutes and 69 mL [@tang2020]. Cementing adds about eight minutes to a hemiarthroplasty [@he2023], so with the same fixation in both groups the difference in time would probably have been larger.
 

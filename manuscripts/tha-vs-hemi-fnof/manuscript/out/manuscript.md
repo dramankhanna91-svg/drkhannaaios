@@ -26,7 +26,7 @@ The American Academy of Orthopaedic Surgeons (AAOS) guideline states that, in pr
 
 Several of these trials enrolled patients in their eighties; the mean age was 81 years in one and 86 years in another [4,11]. Patients aged 55 to 70 years are likely to place higher demands on the hip for longer. In a retrospective series of patients over 70 years, conversion of a bipolar HA for acetabular erosion was more frequent in patients aged 70 to 75 years than in those over 80 years (6.1% vs 2.0%) [12]. To our knowledge, comparative data from Indian hospitals come from a few small studies of patients over 60 years [13–15].
 
-We therefore compared early functional outcome, operative time, blood loss and complications after uncemented THA and cemented HA in patients aged 55 to 70 years with an intracapsular femoral neck fracture.
+We therefore compared early functional outcome, operative time, blood loss and complications after uncemented THA and cemented HA in patients aged 55 to 70 years with a femoral neck fracture.
 
 ## Materials and Methods
 
@@ -104,7 +104,7 @@ In this cohort of patients aged 55 to 70 years, the Harris Hip Score was higher 
 
 The size of the difference resembles that in older randomised trials. A 2012 meta-analysis of eight trials, which predates the HEALTH trial, reported weighted mean Harris Hip Scores of 81 after THA and 77 after HA [21]. A later meta-analysis of 25 trials found no difference within six months, and a difference only between one and five years [22].
 
-Among Indian studies of similar size, Sonaje et al. randomised 42 patients and found modified Harris Hip Scores of 88.0 and 83.9 at two years, a difference that was not statistically significant [13]. Prasad et al. compared the same combination as we did, uncemented THA and cemented bipolar HA, in 40 randomised patients. Scores were higher after THA at three months but not significantly different at six or twelve months [15].
+Among Indian studies of similar size, Sonaje et al. randomised 42 patients and found modified Harris Hip Scores of 88.0 and 83.9 at two years, a non-significant difference [13]. Prasad et al. compared the same combination as we did, uncemented THA and cemented bipolar HA, in 40 randomised patients. Scores were higher after THA at three months but not significantly different at six or twelve months [15].
 
 The extra operating time and blood loss with THA are typical: pooled estimates are 20 minutes and 69 mL [22]. Cementing adds about eight minutes to a hemiarthroplasty [23], so with the same fixation in both groups the difference in time would probably have been larger.
 
