@@ -2,7 +2,7 @@
 
 ### Baseline characteristics
 
-Forty-two patients were analysed, 21 in each group. The mean age was 65.2 years (SD 5.0; range 55 to 70), and 28 patients (67%) were aged 65 to 70 years. The fracture followed a low-energy fall in 41 patients (98%), and 37 fractures (88%) were displaced (Garden III or IV) **[AQ21]**.
+Forty-two patients were included, 21 in each group; none was lost to follow-up or died before the six-month visit. The mean age was 65.2 years (SD 5.0; range 55 to 70), and 28 patients (67%) were aged 65 to 70 years. The fracture followed a low-energy fall in 41 patients (98%), and 37 fractures (88%) were displaced (Garden III or IV) **[AQ21]**.
 
 Age and fracture type were balanced. The THA group included more women (67% vs 48%) and was fitter (Table 1). A systemic comorbidity was present in 8 of 21 THA patients (38%) and 16 of 21 HA patients (76%; p = 0.028). A high pre-injury activity level was recorded in 15 THA patients (71%) and 8 HA patients (38%; p = 0.062). Cognition was intact in 20 THA patients (95%) and 15 HA patients (71%; p = 0.093); four HA patients had moderate impairment.
 
@@ -22,4 +22,4 @@ At six months all 21 THA patients and 19 of 21 HA patients (90%) were Katz index
 
 ### Complications
 
-The study was too small to compare the frequency of complications (Table 2). One HA patient had a dislocation **[AQ9: timing and treatment]**; there was none after THA. A limb-length discrepancy, in every case lengthening of the operated limb, was recorded in one THA patient (2 cm) and four HA patients (0.5 to 2.5 cm). Lengthening was 1 cm or more in one THA and three HA patients. One patient had serous wound discharge on the third day, which settled after culture-directed antibiotics and was not classed as an infection **[AQ9: group and culture result]**. Among patients who completed follow-up, no deep surgical-site infection, stem loosening or re-operation was recorded in either group, and no acetabular erosion in the HA group **[AQ10: confirm no death, thromboembolism, peri-prosthetic fracture or nerve injury]**.
+The study was too small to compare the frequency of complications (Table 2). One HA patient had a dislocation on the tenth post-operative day, treated by closed reduction; there was none after THA. A limb-length discrepancy, in every case lengthening of the operated limb, was recorded in one THA patient (2 cm) and four HA patients (0.5 to 2.5 cm). Lengthening was 1 cm or more in one THA and three HA patients. One patient had serous wound discharge on the third day **[AQ9: group]**. No organism was cultured, the discharge settled, and it was not classed as an infection. No deep surgical-site infection, stem loosening or re-operation was recorded in either group, and no acetabular erosion in the HA group. No death, venous thromboembolism, peri-prosthetic fracture, nerve injury or cement reaction was recorded.
