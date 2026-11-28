@@ -6,8 +6,12 @@ The dissertation PDF is not stored here; only aggregate data transcribed from it
 ## Status
 
 Draft complete, reviewed by six agents, **not ready to submit** until the authors resolve the queries in
-`manuscript/submission/author_queries.md` — above all the ethics-approval date (AQ1), how the operation
-was chosen (AQ4) and the patient-level master chart (AQ6).
+`manuscript/submission/author_queries.md` — above all the ethics-approval date (AQ1), patient flow (AQ3),
+how the operation was chosen (AQ4) and the patient-level master chart (AQ6).
+
+Target format: Journal of Clinical Orthopaedics and Trauma (3,000 words, structured abstract, STROBE);
+also within the free-publication limits of Cureus (30 references, 10 authors). See
+`literature/A4_journal_scout.md` for the ranking and what could not be verified.
 
 ## Layout
 
@@ -19,7 +23,7 @@ was chosen (AQ4) and the patient-level master chart (AQ6).
 | `literature/A1…A4_*.md` | PubMed-verified reference extracts, evidence synthesis, journal scouting. |
 | `manuscript/src/*.md`, `refs.json`, `build.py` | Manuscript sources with `[@key]` citations; the build numbers them and writes `out/`. |
 | `manuscript/out/` | `manuscript.md`, `manuscript_blinded.docx`, numbered sections. |
-| `manuscript/reviews/R1…R6_*.md` | Peer-review and audit reports, STROBE checklist. |
+| `manuscript/reviews/R1…R6_*.md` | Peer-review and audit reports on the first draft, and the STROBE checklist (prepared before revision; refresh it once the author queries are answered). |
 | `manuscript/submission/` | Title page, cover letter, author queries. |
 
 ## Rebuild
@@ -39,10 +43,10 @@ in a Claude Code session: the larger model for reasoning, the small model for lo
 
 | PaperOrchestra stage | Who did it | Output |
 | --- | --- | --- |
-| Raw materials (idea + experimental log) | Orchestrator (large model): read the thesis, transcribed every table, logged 12 internal discrepancies | `raw_materials/` |
+| Raw materials (idea + experimental log) | Orchestrator (large model): read the thesis, transcribed every table, logged its internal discrepancies | `raw_materials/` |
 | Outline | Orchestrator | section plan, table and figure plan |
 | Plotting | Orchestrator; exact tests in SciPy, figures in Matplotlib | `analysis/`, `figures/` |
-| Literature review | 2 small-model agents verified 36 classic and trial references on PubMed; 1 large-model agent synthesised 70 further verified references; 1 large-model agent screened 22 journals | `literature/` |
+| Literature review | 2 small-model agents checked 36 classic and trial references on PubMed (32 confirmed); 1 large-model agent synthesised 70 further verified references; 1 large-model agent screened 22 journals | `literature/` |
 | Section writing | Orchestrator | `manuscript/src/` |
 | Content refinement (simulated peer review) | 2 large-model reviewers (statistics; clinical content and citation claims) and 4 small-model auditors (numbers, reference list, STROBE, copy-edit) | `manuscript/reviews/` |
-| Revision | Orchestrator applied the review findings | `manuscript/out/` |
+| Revision | Orchestrator applied the review findings: deterministic exact tests, a bounded confidence interval for the main result, softened claims, fuller peri-operative reporting, 13 citation sentences tightened | `manuscript/out/` |

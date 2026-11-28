@@ -8,7 +8,8 @@
         -10.2,
         44.2
       ],
-      "fisher_p": 0.35
+      "fisher_p": 0.35,
+      "standardised_difference": 0.39
     },
     "Low socio-economic class (modified Kuppuswamy)": {
       "THA": "17/21 (81.0%)",
@@ -18,7 +19,8 @@
         -31.6,
         13.0
       ],
-      "fisher_p": 0.66
+      "fisher_p": 0.66,
+      "standardised_difference": 0.27
     },
     "Low-energy fall as mechanism": {
       "THA": "20/21 (95.2%)",
@@ -28,7 +30,8 @@
         -22.7,
         11.2
       ],
-      "fisher_p": 1.0
+      "fisher_p": 1.0,
+      "standardised_difference": 0.32
     },
     "Any systemic comorbidity": {
       "THA": "8/21 (38.1%)",
@@ -38,7 +41,8 @@
         -59.9,
         -8.2
       ],
-      "fisher_p": 0.028
+      "fisher_p": 0.028,
+      "standardised_difference": 0.83
     },
     "Hypertension (alone or combined)": {
       "THA": "6/21 (28.6%)",
@@ -48,7 +52,8 @@
         -56.1,
         -3.3
       ],
-      "fisher_p": 0.062
+      "fisher_p": 0.062,
+      "standardised_difference": 0.71
     },
     "Diabetes mellitus (alone or combined)": {
       "THA": "3/21 (14.3%)",
@@ -58,7 +63,8 @@
         -46.8,
         2.9
       ],
-      "fisher_p": 0.16
+      "fisher_p": 0.16,
+      "standardised_difference": 0.56
     },
     "Walking without support before injury": {
       "THA": "20/21 (95.2%)",
@@ -68,7 +74,8 @@
         -3.2,
         40.7
       ],
-      "fisher_p": 0.18
+      "fisher_p": 0.18,
+      "standardised_difference": 0.57
     },
     "High pre-injury activity level": {
       "THA": "15/21 (71.4%)",
@@ -78,7 +85,8 @@
         3.3,
         56.1
       ],
-      "fisher_p": 0.062
+      "fisher_p": 0.062,
+      "standardised_difference": 0.71
     },
     "Intact cognition (SPMSQ)": {
       "THA": "20/21 (95.2%)",
@@ -88,7 +96,8 @@
         -3.2,
         40.7
       ],
-      "fisher_p": 0.18
+      "fisher_p": 0.18,
+      "standardised_difference": 0.57
     },
     "BMI >= 25 kg/m2": {
       "THA": "11/21 (52.4%)",
@@ -98,7 +107,8 @@
         -31.9,
         23.4
       ],
-      "fisher_p": 1.0
+      "fisher_p": 1.0,
+      "standardised_difference": 0.1
     },
     "Displaced fracture (Garden III-IV)": {
       "THA": "18/21 (85.7%)",
@@ -108,7 +118,8 @@
         -26.2,
         16.7
       ],
-      "fisher_p": 1.0
+      "fisher_p": 1.0,
+      "standardised_difference": 0.15
     },
     "Limb-length discrepancy (any)": {
       "THA": "1/21 (4.8%)",
@@ -118,7 +129,8 @@
         -35.6,
         6.9
       ],
-      "fisher_p": 0.34
+      "fisher_p": 0.34,
+      "standardised_difference": 0.45
     },
     "Dislocation": {
       "THA": "0/21 (0.0%)",
@@ -128,7 +140,8 @@
         -22.7,
         11.2
       ],
-      "fisher_p": 1.0
+      "fisher_p": 1.0,
+      "standardised_difference": 0.32
     },
     "Superficial or deep infection": {
       "THA": "0/21 (0.0%)",
@@ -138,7 +151,8 @@
         -15.5,
         15.5
       ],
-      "fisher_p": 1.0
+      "fisher_p": 1.0,
+      "standardised_difference": 0.0
     },
     "Revision surgery": {
       "THA": "0/21 (0.0%)",
@@ -148,7 +162,8 @@
         -15.5,
         15.5
       ],
-      "fisher_p": 1.0
+      "fisher_p": 1.0,
+      "standardised_difference": 0.0
     },
     "HHS >= 81 at 6 months (thesis 'good' band, Table 15)": {
       "THA": "20/21 (95.2%)",
@@ -158,7 +173,8 @@
         48.6,
         88.2
       ],
-      "fisher_p": 7.2e-07
+      "fisher_p": 7.2e-07,
+      "standardised_difference": 2.41
     },
     "Katz ADL index A at 6 months": {
       "THA": "21/21 (100.0%)",
@@ -168,7 +184,8 @@
         -7.4,
         28.9
       ],
-      "fisher_p": 0.49
+      "fisher_p": 0.49,
+      "standardised_difference": 0.46
     }
   },
   "rxc": {
@@ -185,7 +202,7 @@
         8,
         4
       ],
-      "exact_p": 0.043
+      "exact_p": 0.044
     },
     "Garden type (II / III / IV)": {
       "THA": [
@@ -211,7 +228,7 @@
         4,
         1
       ],
-      "exact_p": 0.2
+      "exact_p": 0.18
     },
     "Occupation (retired / housewife / labourer / employed)": {
       "THA": [
@@ -226,7 +243,7 @@
         1,
         0
       ],
-      "exact_p": 0.067
+      "exact_p": 0.069
     }
   },
   "ordinal": {
@@ -253,8 +270,8 @@
       "reported_mean_HA": 69,
       "reported_mean_difference": 14,
       "mann_whitney_U": 356.0,
-      "mann_whitney_p": 0.00022,
-      "permutation_p": 0.00015
+      "asymptotic_p": 0.00022,
+      "exact_p": 0.00018
     },
     "Intra-operative blood loss (mL)": {
       "bins": [
@@ -285,8 +302,8 @@
       "reported_mean_HA": 305,
       "reported_mean_difference": 91,
       "mann_whitney_U": 352.5,
-      "mann_whitney_p": 0.00022,
-      "permutation_p": 8e-05
+      "asymptotic_p": 0.00022,
+      "exact_p": 6.8e-05
     },
     "HHS at 2 weeks": {
       "bins": [
@@ -311,8 +328,8 @@
       "reported_mean_HA": 72.4,
       "reported_mean_difference": 4.1,
       "mann_whitney_U": 362.0,
-      "mann_whitney_p": 6.1e-05,
-      "permutation_p": 0.00013
+      "asymptotic_p": 6.1e-05,
+      "exact_p": 7.9e-05
     },
     "HHS at 1 month": {
       "bins": [
@@ -337,8 +354,8 @@
       "reported_mean_HA": 74.3,
       "reported_mean_difference": 4.3,
       "mann_whitney_U": 293.5,
-      "mann_whitney_p": 0.041,
-      "permutation_p": 0.048
+      "asymptotic_p": 0.041,
+      "exact_p": 0.048
     },
     "HHS at 3 months": {
       "bins": [
@@ -363,8 +380,8 @@
       "reported_mean_HA": 76.5,
       "reported_mean_difference": 3.6,
       "mann_whitney_U": 274.5,
-      "mann_whitney_p": 0.11,
-      "permutation_p": 0.074
+      "asymptotic_p": 0.11,
+      "exact_p": 0.073
     },
     "HHS at 6 months": {
       "bins": [
@@ -389,8 +406,19 @@
       "reported_mean_HA": 77.8,
       "reported_mean_difference": 4.5,
       "mann_whitney_U": 389.0,
-      "mann_whitney_p": 1e-06,
-      "permutation_p": 5e-06
+      "asymptotic_p": 1e-06,
+      "exact_p": 6.8e-07
     }
-  }
+  },
+  "hhs_6_month_bound": {
+    "max_sd_THA": 2.43,
+    "max_sd_HA": 3.91,
+    "welch_df": 33.5,
+    "widest_ci95": [
+      2.5,
+      6.5
+    ]
+  },
+  "zero_events_in_21_upper_95": 16.1,
+  "bmi_as_ordinal_exact_p": 0.16
 }

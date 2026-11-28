@@ -57,7 +57,7 @@ HHS = Harris Hip Score.
 
 ## 2. Baseline characteristics (THA n = 21 vs HA n = 21)
 
-Overall: mean age 65.2 years (range 55–70); 55–59 y: 7 (17 %), 60–64 y: 7 (17 %), 65–70 y: 28 (66 %).
+Overall: mean age 65.2 years (range 55–70); 55–59 y: 7 (17 %), 60–64 y: 7 (17 %), 65–70 y: 28 (67 %; the thesis prints 66).
 Age by group not reported (thesis comparison table gives mean 65 in each group). 24 women (57 %), 18 men.
 
 | Characteristic | THA | HA | p |
@@ -73,12 +73,12 @@ Age by group not reported (thesis comparison table gives mean 65 in each group).
 | – detail HA: HTN 5, DM 2, HTN+DM 3, HTN+stroke 2, HTN+DM+CKD 2, HTN+DM+chronic liver disease 1, pulmonary TB 1, none 5 | | | |
 | Walking unaided before injury | 20 (95.2 %) | 16 (76.2 %) | 0.18 |
 | High pre-injury activity level | 15 (71.4 %) | 8 (38.1 %) | 0.062 |
-| Cognition intact / mild / moderate impairment | 20 / 1 / 0 | 16 / 4 / 1 | 0.20 |
-| BMI normal / overweight / obese I / obese II | 8 / 2 / 10 / 1 | 2 / 7 / 8 / 4 | 0.043 |
+| Cognition intact / mild / moderate impairment | 20 / 1 / 0 | 16 / 4 / 1 | 0.18 |
+| BMI normal / overweight / obese I / obese II | 8 / 2 / 10 / 1 | 2 / 7 / 8 / 4 | 0.044 |
 | Garden II / III / IV | 3 / 9 / 9 | 2 / 10 / 9 | 1.00 |
-| Occupation retired / housewife / labourer / employed | 6 / 9 / 5 / 1 | 13 / 7 / 1 / 0 | 0.067 |
+| Occupation retired / housewife / labourer / employed | 6 / 9 / 5 / 1 | 13 / 7 / 1 / 0 | 0.069 |
 
-Tests: Fisher's exact (2x2) or Fisher–Freeman–Halton exact (r x 2).
+Tests: Fisher's exact (2x2) or Fisher–Freeman–Halton exact (r x 2), by full enumeration.
 
 ## 3. Operative data
 
@@ -97,10 +97,12 @@ No standard deviations are available. Transfusion rates, hospital stay: not repo
 |---|---|---|---|---|---|---|---|
 | 2 weeks | 76.5 | 72.4 | 4.1 | 0 / 5 / 16 / 0 | 2 / 16 / 3 / 0 | <0.001 | <0.001 |
 | 1 month | 78.6 | 74.3 | 4.3 | 0 / 6 / 14 / 1 | 1 / 12 / 7 / 1 | 0.048 | 0.041 |
-| 3 months | 80.1 | 76.5 | 3.6 | 0 / 3 / 11 / 7 | 0 / 3 / 17 / 1 | 0.074 | 0.11 |
+| 3 months | 80.1 | 76.5 | 3.6 | 0 / 3 / 11 / 7 | 0 / 3 / 17 / 1 | 0.073 | 0.11 |
 | 6 months (primary) | 82.3 | 77.8 | 4.5 | 0 / 0 / 1 / 20 | 0 / 1 / 16 / 4 | <0.001 | <0.001 |
 
 - Gain from 2 weeks to 6 months: THA +5.8, HA +5.4 points.
+- Largest SD compatible with the six-month bands and means: THA 2.43, HA 3.91; widest 95 % CI (Welch)
+  for the six-month difference: 2.5 to 6.5 points.
 - HHS >= 81 ("good") at 6 months per Table 15: THA 20/21 (95.2 %), HA 4/21 (19.0 %); difference 76.2
   percentage points (95 % CI 48.6 to 88.2); Fisher p < 0.001. No patient in either group reached
   "excellent" (>90) and none was "poor" (<70) at 6 months.

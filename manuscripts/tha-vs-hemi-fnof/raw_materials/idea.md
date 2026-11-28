@@ -1,8 +1,8 @@
 # Idea / framing document (PaperOrchestra "idea" input)
 
 ## Working title
-Uncemented total hip arthroplasty versus cemented bipolar hemiarthroplasty for intracapsular femoral
-neck fracture in patients aged 55–70 years: a prospective comparative study
+Early outcomes of uncemented total hip arthroplasty versus cemented bipolar hemiarthroplasty for
+femoral neck fracture in patients aged 55 to 70 years: a prospective non-randomised comparative study
 
 ## Clinical question
 In "young-elderly" patients (55–70 years) with an intracapsular femoral neck fracture — a group that is
