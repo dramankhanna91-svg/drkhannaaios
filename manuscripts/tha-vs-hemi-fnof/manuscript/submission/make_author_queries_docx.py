@@ -14,7 +14,7 @@ lines = open(os.path.join(HERE, "author_queries.md"), encoding="utf-8").read().s
 rows = [[c.strip() for c in l.strip().strip("|").split("|")] for l in lines if l.startswith("| AQ")]
 intro = [l for l in lines if l and not l.startswith(("|", "#", "-"))]
 notes = [l[2:] for l in lines if l.startswith("- ")]
-BLOCKING = {"AQ1", "AQ3", "AQ4", "AQ6"}
+BLOCKING = {"AQ1", "AQ3", "AQ4"}
 
 doc = Document()
 sec = doc.sections[0]
@@ -46,7 +46,7 @@ add_runs(p, "Manuscript: Early outcomes of uncemented total hip arthroplasty ver
             "hemiarthroplasty for femoral neck fracture in patients aged 55 to 70 years.")
 p = doc.add_paragraph()
 add_runs(p, "Each **[AQ]** marker in the manuscript refers to a row below. Please write the answer in the "
-            "last column. The four shaded queries (**AQ1, AQ3, AQ4, AQ6**) must be answered before the "
+            "last column. The three shaded queries (**AQ1, AQ3, AQ4**) must be answered before the "
             "manuscript can be submitted; the others are needed for a complete submission.")
 
 widths = [Cm(1.3), Cm(9.2), Cm(6.2), Cm(2.6), Cm(7.4)]
@@ -79,7 +79,7 @@ for col, w in zip(table.columns, widths):
 for gc, w in zip(table._tbl.tblGrid.findall(qn("w:gridCol")), widths):
     gc.set(qn("w:w"), str(int(w.twips)))
 
-doc.add_heading("Discrepancies in the thesis already resolved in the draft", level=2)
+doc.add_heading("Notes", level=2)
 for n in notes:
     add_runs(doc.add_paragraph(style="List Bullet"), n)
 doc.save(os.path.join(HERE, "author_queries.docx"))

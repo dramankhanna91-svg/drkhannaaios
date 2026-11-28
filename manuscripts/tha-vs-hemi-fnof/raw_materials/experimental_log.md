@@ -9,6 +9,38 @@ re-computed from those tables by `analysis/stats.py` (see `analysis/results.md`)
 Abbreviations: THA = total hip arthroplasty (uncemented); HA = bipolar hemiarthroplasty (cemented);
 HHS = Harris Hip Score.
 
+## 0. Update: the master chart now supersedes the thesis tables
+
+The authors supplied the patient-level master chart (42 patients) and the ethics-committee letter.
+Every study number in the manuscript now comes from `analysis/results_patient_level.md`, produced by
+`analysis/patient_level.py` from a de-identified copy of the chart (names removed; kept out of git in
+`private/`). Sections 2 to 6 below record what the THESIS printed and are kept only for comparison.
+
+Ethics letter (seen): Research Review Committee-1, No. GMCS/STU/RRC-1/Approval/18465/25, letter dated
+13-08-2025; protocol No. 1214/24 dated 26-07-2024; approved at the meeting of 24-09-2024. The chart has
+no dates of admission or surgery, so whether enrolment followed approval is still unanswered.
+
+Differences between the master chart and the thesis:
+
+| Item | Thesis | Master chart (used) |
+|---|---|---|
+| HHS 2 weeks, THA / HA | 76.5 / 72.4 | 76.6 / 73.0 |
+| HHS 1 month | 78.6 / 74.3 | 78.6 / 74.9 |
+| HHS 3 months | 80.1 / 76.5 | 80.9 / 76.9 |
+| HHS 6 months | 82.3 / 77.8 (difference 4.5) | 82.5 / 78.6 (difference 3.9) |
+| Operative time, min | 83 / 69; fastest THA 65 | 81.4 / 68.6; fastest THA 69 |
+| Blood loss, mL | 396 / 305 | 374 / 300 |
+| Cognition, HA (intact / mild / moderate) | 16 / 4 / 1 | 15 / 2 / 4 |
+| BMI category, HA (normal / overweight / obese I / obese II) | 2 / 7 / 8 / 4 | 4 / 5 / 8 / 4 |
+| Occupation, THA (retired / housewife) | 6 / 9 | 5 / 10 |
+| Hemiarthroplasty type | "almost all" bipolar | 20 bipolar, 1 unipolar |
+| General anaesthesia | 2 (group not stated) | 2, both HA |
+| "Functional result" label | HA: 20 fair, 1 good | chart labels are inconsistent with the scores for five HA patients; the analysis uses the scores (HHS 80 or more: THA 20, HA 5) |
+
+Unchanged and confirmed by the chart: sex, socio-economic class, mechanism, comorbidities, walking status,
+activity level, Garden type, limb lengthening (THA 2 cm; HA 0.5, 1.5, 2, 2.5 cm), one HA dislocation,
+Katz index (two HA patients index B), no infection, loosening, erosion or revision recorded.
+
 ## 1. Design facts (as stated in the thesis)
 
 - Setting: Department of Orthopaedics, New Civil Hospital / Government Medical College, Surat, Gujarat, India.

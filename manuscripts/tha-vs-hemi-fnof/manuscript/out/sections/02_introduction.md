@@ -8,4 +8,4 @@ The American Academy of Orthopaedic Surgeons (AAOS) guideline states that THA ma
 
 Several of these trials enrolled patients in their eighties; the mean age was 81 years in one and 86 years in another [4,11]. Patients aged 55 to 70 years are likely to place higher demands on the hip for longer. In a retrospective series of patients over 70 years, conversion of a bipolar HA for acetabular erosion was more frequent at 70 to 75 years than over 80 years (6.1% vs 2.0%) [12]. To our knowledge, comparative data from Indian hospitals come from a few small studies of patients over 60 years [13–15].
 
-We therefore compared early functional outcome, operative time, blood loss and complications after uncemented THA and cemented bipolar HA in patients aged 55 to 70 years with an intracapsular femoral neck fracture.
+We therefore compared early functional outcome, operative time, blood loss and complications after uncemented THA and cemented HA in patients aged 55 to 70 years with an intracapsular femoral neck fracture.

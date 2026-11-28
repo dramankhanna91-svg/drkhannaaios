@@ -1,16 +1,16 @@
 ## Conclusion
 
-In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was followed by a Harris Hip Score 4.5 points higher at six months than cemented bipolar HA. It took 14 minutes longer and was associated with about 90 mL more blood loss. The difference in score was smaller than the 10-point threshold used in a trial in this age group. The THA group was fitter at baseline, and fixation differed between the groups. The choice between the procedures should remain individual until randomised evidence with longer follow-up is available.
+In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was followed by a Harris Hip Score 3.9 points higher at six months than cemented HA. It took 13 minutes longer and was associated with about 70 mL more blood loss. The difference in score was smaller than the 10-point threshold used in a trial in this age group and was present from the first visit. The THA group was fitter at baseline, and fixation differed between the groups. The choice between the procedures should remain individual until randomised evidence with longer follow-up is available.
 
 ## Declarations
 
-**Ethics approval and consent.** The study was approved by the institutional ethics committee of Government Medical College, Surat (Research Review Committee-1; protocol No. 1214/24; approval No. GMCS/STU/RRC-1/Approval/18465/25) **[AQ1: give the date of approval and confirm that it preceded enrolment]**. Written informed consent was obtained from all participants. **[AQ13: state the CTRI registration number, or state that the study was observational and not registered.]**
+**Ethics approval and consent.** The study was approved by the institutional ethics committee of Government Medical College, Surat (Research Review Committee-1; protocol No. 1214/24; approval No. GMCS/STU/RRC-1/Approval/18465/25) at its meeting on 24 September 2024 **[AQ1: confirm that the first patient was enrolled after this date]**. Written informed consent was obtained from all participants. **[AQ13: state the CTRI registration number, or state that the study was observational and not registered.]**
 
 **Funding.** This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors **[AQ14: confirm]**.
 
 **Conflict of interest.** The authors declare no conflict of interest **[AQ14: confirm]**.
 
-**Data availability.** The de-identified data that support the findings are available from the corresponding author on reasonable request **[AQ6]**.
+**Data availability.** The de-identified data that support the findings are available from the corresponding author on reasonable request.
 
 **Author contributions.** **[AQ15: list each author's contribution (conception, surgery, data collection, analysis, drafting, critical revision) and confirm that all authors approved the final version.]**
 
