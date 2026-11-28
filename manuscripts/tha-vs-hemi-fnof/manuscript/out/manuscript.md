@@ -2,13 +2,13 @@
 
 **Running title:** THA versus bipolar hemiarthroplasty at 55 to 70 years
 
-### Abstract
+## Abstract
 
 **Background:** Evidence on total hip arthroplasty (THA) versus hemiarthroplasty (HA) for femoral neck fracture is limited in patients aged 55 to 70 years. We compared early outcomes of uncemented THA and cemented bipolar HA in this age group.
 
-**Methods:** In this prospective non-randomised study at a teaching hospital in India, 42 patients aged 55 to 70 years with an intracapsular femoral neck fracture underwent uncemented THA (n = 21) or cemented bipolar HA (n = 21) through a posterior approach. The procedure was chosen by the treating surgeons. Only patients who completed six months of follow-up were analysed. The main outcome was the Harris Hip Score (HHS) at six months. Secondary outcomes included operative time, blood loss and complications.
+**Methods:** In this prospective non-randomised study at a teaching hospital in India, 42 patients aged 55 to 70 years with an intracapsular femoral neck fracture underwent uncemented THA (n = 21) or cemented bipolar HA (n = 21). All operations used a posterior approach. The procedure was chosen by the treating surgeons. Only patients who completed six months of follow-up were analysed. The main outcome was the Harris Hip Score (HHS) at six months. Secondary outcomes included operative time, blood loss and complications.
 
-**Results:** Fewer THA patients had a comorbidity (38% vs 76%; p = 0.028), and the THA group was more often highly active before injury (71% vs 38%; p = 0.062). Mean HHS at six months was 82.3 after THA and 77.8 after HA, a difference of 4.5 points (widest 95% CI compatible with the banded scores, 2.5 to 6.5). THA took longer (83 vs 69 minutes) and was associated with more blood loss (396 vs 305 mL) (both p < 0.001). One HA dislocated. Limb lengthening of 1 cm or more was recorded in one THA and three HA patients. No deep infection or re-operation was recorded.
+**Results:** Fewer THA patients had a comorbidity (38% vs 76%; p = 0.028), and the THA group was more often highly active before injury (71% vs 38%; p = 0.062). Mean HHS at six months was 82.3 after THA and 77.8 after HA, a difference of 4.5 points (widest 95% confidence interval compatible with the banded scores, 2.5 to 6.5). THA took longer (83 vs 69 minutes) and was associated with more blood loss (396 vs 305 mL) (both p < 0.001). One HA dislocated. Limb lengthening of 1 cm or more was recorded in one THA and three HA patients. No deep infection or re-operation was recorded.
 
 **Conclusion:** Uncemented THA was followed by a higher early HHS than cemented bipolar HA, with longer surgery and more bleeding. The difference was smaller than the 10-point threshold used in a trial in this age group. The THA group was fitter at baseline and fixation differed, so the difference cannot be attributed to the type of arthroplasty. A randomised comparison with longer follow-up is needed in this age group.
 
@@ -22,9 +22,9 @@ The number of hip fractures worldwide is projected to rise from 1.66 million in 
 
 Whether the arthroplasty should be a hemiarthroplasty (HA) or a total hip arthroplasty (THA) remains debated. An early trial in active, lucid patients with a mean age of 81 years found higher Harris Hip Scores after THA at one and four years, with longer operations and more blood loss [4,5]. The largest trial, HEALTH, randomised 1,495 patients aged 50 years or more. Secondary hip procedures within 24 months were similar after THA and HA (7.9% and 8.3%), and function favoured THA only modestly [6]. A subsequent meta-analysis of 16 trials found no significant difference in function up to three years [7]. A Cochrane review concluded that any benefit of THA is likely to be small and not clinically appreciable, and that dislocation is about twice as frequent [8].
 
-The guideline of the American Academy of Orthopaedic Surgeons (AAOS) states that THA may give a functional benefit over HA, at the risk of more complications [9]. The guideline of the National Institute for Health and Care Excellence (NICE) advises that THA be considered in place of HA for selected patients with a displaced intracapsular fracture; one criterion is walking independently out of doors with no more than a stick [10] **[AQ12: check both sentences, and the remaining NICE criteria, against the source documents]**.
+The American Academy of Orthopaedic Surgeons (AAOS) guideline states that THA may give a functional benefit over HA, at the risk of more complications [9]. The National Institute for Health and Care Excellence (NICE) guideline advises that THA be considered in place of HA for selected patients with a displaced intracapsular fracture. One criterion is walking independently out of doors with no more than a stick [10] **[AQ12: check both sentences, and the remaining NICE criteria, against the source documents]**.
 
-Several of these trials enrolled patients in their eighties; the mean age was 81 years in one and 86 years in another [4,11]. Patients aged 55 to 70 years are likely to place higher demands on the hip for longer. In a retrospective series of patients over 70 years, conversion of a bipolar HA for acetabular erosion was more frequent at 70 to 75 years than over 80 years (6.1% against 2.0%) [12]. To our knowledge, comparative data from Indian hospitals come from a few small studies of patients over 60 years [13–15].
+Several of these trials enrolled patients in their eighties; the mean age was 81 years in one and 86 years in another [4,11]. Patients aged 55 to 70 years are likely to place higher demands on the hip for longer. In a retrospective series of patients over 70 years, conversion of a bipolar HA for acetabular erosion was more frequent at 70 to 75 years than over 80 years (6.1% vs 2.0%) [12]. To our knowledge, comparative data from Indian hospitals come from a few small studies of patients over 60 years [13–15].
 
 We therefore compared early functional outcome, operative time, blood loss and complications after uncemented THA and cemented bipolar HA in patients aged 55 to 70 years with an intracapsular femoral neck fracture.
 
@@ -42,7 +42,7 @@ The procedure was not randomised. It was chosen by the treating surgeons **[AQ4:
 
 ### Pre-operative assessment
 
-Fractures were classified on an anteroposterior pelvic radiograph according to Garden [17]. Pre-injury walking ability and activity level were recorded from the history **[AQ21: definitions]**. Skin traction of 2 to 5 kg was applied before surgery. Cognition was assessed with the Short Portable Mental Status Questionnaire [18], socio-economic class with the modified Kuppuswamy scale, and body mass index (BMI) with Asia-Pacific categories, which use lower cut-off values than the international classification [19].
+Fractures were classified on an anteroposterior pelvic radiograph according to Garden [17]. Pre-injury walking ability and activity level were recorded from the history **[AQ21: definitions]**. Skin traction of 2 to 5 kg was applied before surgery. Cognition was assessed with the Short Portable Mental Status Questionnaire [18] and socio-economic class with the modified Kuppuswamy scale. Body mass index (BMI) was grouped in Asia-Pacific categories, which are lower than the international cut-off values retained by a WHO consultation [19].
 
 ### Surgical technique
 
@@ -56,29 +56,29 @@ After surgery, patients received intravenous ceftriaxone–sulbactam 1.5 g twice
 
 ### Outcome measures
 
-Patients were reviewed at two weeks, one month, three months and six months. The main outcome was the Harris Hip Score (HHS; 0 to 100, higher scores indicating better function) [20] at six months. Scores were tabulated in five-point bands. As defined in the study proforma, a score of 70 or less was poor, 71 to 80 fair, 81 to 90 good and 91 to 100 excellent. This differs by one point from the conventional grading (80 to 89 good), which the banding did not allow us to apply **[AQ8]**.
+Patients were reviewed at two weeks, one month, three months and six months. The main outcome was the Harris Hip Score (HHS; 0 to 100, higher scores indicating better function) [20] at six months. Scores were tabulated in five-point bands. As defined in the study proforma, a score below 70 was poor, 71 to 80 fair, 81 to 90 good and 91 to 100 excellent. This differs by one point from the conventional grading (80 to 89 good), which the banding did not allow us to apply **[AQ8]**.
 
 Secondary outcomes were the HHS at the earlier visits, the Katz index of independence in activities of daily living at six months [21], operative time from skin incision to closure, and intra-operative blood loss. Blood loss was estimated from the suction volume, less the irrigation fluid, plus a visual estimate of swab saturation. Drain output was not included. Dislocation, surgical-site infection, limb-length discrepancy, stem loosening, acetabular erosion and re-operation were recorded at each visit **[AQ9: definitions and method of measuring limb length]**. Radiographs were taken at each visit **[AQ23]**.
 
 ### Bias
 
-Allocation and outcome assessment were not blinded. The HHS and the Katz index were recorded by the treating team, who knew which operation had been performed **[AQ20]**. The same approach, follow-up schedule and proforma were used in both groups.
+Allocation and outcome assessment were not blinded. The HHS and the Katz index were recorded by the treating team, who knew which operation had been performed **[AQ20]**. The same approach, follow-up schedule and proforma were used in both groups. Selection bias was not addressed by design.
 
 ### Statistical analysis
 
 Patient-level data were not available for this analysis; all tests were computed from the frequency tables of the dissertation **[AQ6]**. Categorical variables were compared with Fisher's exact test, or the Fisher–Freeman–Halton exact test for more than two categories. Baseline balance was also summarised with standardised differences; values above 0.2 were taken to indicate imbalance. Differences in proportions are given with Newcombe 95% confidence intervals (CI).
 
-Operative time, blood loss and HHS had been tabulated in ordered bands, which were compared with an exact permutation form of the Mann–Whitney U test, using mid-ranks for ties. These p values test a shift in band distribution, not a difference in means. Group means are reported without standard deviations. For the six-month HHS we derived the largest standard deviation compatible with the band counts and reported means, which gives the widest possible 95% CI for the difference in means.
+Operative time, blood loss and HHS had been tabulated in ordered bands, which were compared with an exact permutation form of the Mann–Whitney U test, using mid-ranks for ties. These p values test a shift in band distribution, not a difference in means. Group means are reported without standard deviations. For the six-month HHS we derived the largest standard deviation compatible with the band counts, reported means and whole-number scores. The resulting Welch interval, centred on the reported difference, is the widest possible 95% CI.
 
-The protocol did not name a primary outcome **[AQ17]**; we took the six-month HHS as the main comparison. All other comparisons are exploratory and unadjusted for multiplicity. Each visit was analysed separately. No adjustment for baseline imbalance and no sensitivity analysis was attempted because of the sample size. Analyses were performed with Python 3.11 and SciPy 1.17.
+The dissertation did not name a primary outcome **[AQ17]**; we took the six-month HHS as the main comparison. All other comparisons are exploratory and unadjusted for multiplicity. No adjustment for baseline imbalance and no sensitivity analysis was attempted because of the sample size. Analyses were performed with Python 3.11 and SciPy 1.17.
 
 ## Results
 
 ### Baseline characteristics
 
-Forty-two patients were analysed, 21 in each group. The mean age was 65.2 years (range 55 to 70), and 28 patients (67%) were aged 65 to 70 years **[AQ7: age by group]**. Twenty-four patients (57%) were women. The fracture followed a low-energy fall in 41 patients (98%), and 37 fractures (88%) were displaced (Garden III or IV).
+Forty-two patients were analysed, 21 in each group. The mean age was 65.2 years (range 55 to 70), and 28 patients (67%) were aged 65 to 70 years **[AQ7: age by group]**. Twenty-four patients (57%) were women. The fracture followed a low-energy fall in 41 patients (98%), and 37 fractures (88%) were displaced (Garden III or IV) **[AQ21]**.
 
-Socio-economic class and fracture type were balanced. The THA group included more women (67% vs 48%) and was fitter (Table 1). A systemic comorbidity was present in 8 of 21 THA patients (38%) and 16 of 21 HA patients (76%; p = 0.028). A high pre-injury activity level was recorded in 15 THA patients (71%) and 8 HA patients (38%; p = 0.062). BMI categories were distributed differently (p = 0.044), without a consistent direction; a BMI of 25 kg/m² or more was equally common (52% vs 57%).
+Fracture type was balanced. The THA group included more women (67% vs 48%) and was fitter (Table 1). A systemic comorbidity was present in 8 of 21 THA patients (38%) and 16 of 21 HA patients (76%; p = 0.028). A high pre-injury activity level was recorded in 15 THA patients (71%) and 8 HA patients (38%; p = 0.062). BMI categories were distributed differently (p = 0.044), without a consistent direction; a BMI of 25 kg/m² or more was similarly common (52% vs 57%).
 
 ### Operative data
 
@@ -88,11 +88,11 @@ THA took longer and was associated with more bleeding (Table 2). Mean operative 
 
 The mean HHS was higher in the THA group at every visit (Table 3, Figure 1). At six months it was 82.3 after THA and 77.8 after HA, a difference of 4.5 points. The distribution of score bands differed between the groups (p < 0.001). On the widest spread of scores compatible with the tables, the 95% CI for the difference is 2.5 to 6.5 points.
 
-The difference in means was 4.1 points at two weeks, 4.3 points at one month and 3.6 points at three months. The corresponding p values for the band distributions were < 0.001, 0.048 and 0.073. These tests are sensitive to where the band limits fall. Between two weeks and six months the mean score rose by 5.8 points after THA and 5.4 points after HA.
+The difference in means was 4.1 points at two weeks, 4.3 points at one month and 3.6 points at three months. The corresponding p values for the band distributions were < 0.001, 0.048 and 0.073. Between two weeks and six months the mean score rose by 5.8 points after THA and 5.4 points after HA.
 
 At six months, 20 of 21 THA patients (95%) and 4 of 21 HA patients (19%) had a good result, an HHS of 81 or more (Figure 2) **[AQ8]**. The difference was 76 percentage points (95% CI 49 to 88; p < 0.001).
 
-At six months all 21 THA patients and 19 of 21 HA patients (90%) were Katz index A, independent in all six activities; two HA patients were index B (p = 0.49).
+At six months all 21 THA patients and 19 of 21 HA patients (90%) were Katz index A, independent in all six activities; two HA patients were index B, independent in five (p = 0.49).
 
 ### Complications
 
@@ -100,7 +100,7 @@ The study was too small to compare the frequency of complications (Table 2). One
 
 ## Discussion
 
-In this cohort of patients aged 55 to 70 years, the Harris Hip Score was higher after uncemented THA than after cemented bipolar HA at every visit, by 4.5 points at six months. THA took 14 minutes longer and was associated with about 90 mL more blood loss. The THA group was fitter before the fracture and fixation differed, so these differences cannot be attributed to the type of arthroplasty.
+In this cohort of patients aged 55 to 70 years, the Harris Hip Score was higher after uncemented THA than after cemented bipolar HA at every visit, by 4.5 points at six months. THA took 14 minutes longer and was associated with about 90 mL more blood loss. The THA group was fitter before the fracture and fixation differed, so the difference in score cannot be attributed to the type of arthroplasty.
 
 ### Comparison with other studies
 
@@ -112,15 +112,15 @@ The extra operating time and blood loss with THA are typical: pooled estimates a
 
 ### Clinical importance
 
-A difference of 4.5 points is small, and even the upper limit of its widest plausible confidence interval is 6.5 points. A randomised trial restricted to patients aged 55 to 70 years, comparing THA with fixation, pre-specified a between-group difference of 10 points as clinically important [3]. After elective THA, the minimal clinically important improvement in a patient's own score was 16 to 18 points [25]; that is a change within a patient and only an indirect guide. We found no threshold derived in patients with a hip fracture. Our difference is below both figures.
+A difference of 4.5 points is small, and even the upper limit of its widest possible confidence interval is 6.5 points. A randomised trial restricted to patients aged 55 to 70 years, comparing THA with fixation, pre-specified a between-group difference of 10 points as clinically important [3]. After elective THA, the minimal clinically important improvement in a patient's own score was 16 to 18 points [25]; that is a change within a patient and only an indirect guide. We found no threshold derived in patients with a hip fracture.
 
 The proportion of good results differed far more than the mean scores, 95% against 19%. This contrast probably reflects dichotomisation: scores in both groups were tightly clustered, and the 81-point threshold fell between the two clusters. Our findings are consistent with the HEALTH trial and recent pooled analyses, in which THA offered at most a modest functional advantage in the first years after fracture [6–8].
 
 ### Alternative explanations
 
-Three features of the study could explain the difference without any effect of the implant: selection, fixation and assessment. The surgeons chose the procedure, and the THA group had fewer comorbidities and was more active before the fracture. Fitter patients would be expected to score higher after either operation. The difference was already 4.1 points at two weeks, and both groups then gained a similar amount, 5.8 and 5.4 points. A constant difference from the first visit is what a difference between the patients, not the implants, would produce. The same selection is seen in the national hip fracture database for England, Wales and Northern Ireland: among patients eligible for THA, those who received it were younger, fitter, more mobile and cognitively better [26].
+Three features of the study could explain the difference without any effect of the implant: selection, fixation and assessment. The surgeons chose the procedure, and the THA group had fewer comorbidities and was more active before the fracture. Fitter patients would be expected to score higher after either operation. The difference was already 4.1 points at two weeks, and both groups then gained a similar amount, 5.8 and 5.4 points. A constant difference from the first visit is what a difference between the patients, rather than an effect of the implant, would produce **[AQ24]**. The same selection is seen in the national hip fracture database for England, Wales and Northern Ireland: among patients eligible for THA, those who received it were younger, fitter, more mobile and cognitively better [26].
 
-All THA stems were uncemented and the HA stems were cemented, so implant type and fixation cannot be separated. In a meta-analysis of randomised trials of hemiarthroplasty, cemented stems scored 4.6 points higher on the Harris Hip Score at six months than uncemented stems [24]. If the same holds for THA stems, fixation would have favoured our HA group. This is uncertain: in a randomised trial of THA for fracture, function was similar with either stem, and the trial was stopped early because hip complications were more frequent with uncemented stems, nine against one [27]. The AAOS guideline recommends cemented femoral stems, and the NICE guideline cemented implants [9,10] **[AQ12]**. We recorded no such complications, but 21 patients in each group cannot exclude them. Finally, the score was recorded by the treating team, who knew which operation had been performed.
+All THA stems were uncemented and the HA stems were cemented, so implant type and fixation cannot be separated. In a meta-analysis of randomised trials of hemiarthroplasty, cemented stems scored 4.6 points higher on the Harris Hip Score at six months than uncemented stems [24]. If the same holds for THA stems, fixation would have favoured our HA group. This is uncertain: in a randomised trial of THA for fracture, function was similar with either stem. That trial was stopped early because hip complications were more frequent with uncemented stems, nine against one [27]. The AAOS guideline recommends cemented femoral stems, and the NICE guideline cemented implants [9,10] **[AQ12]**. We recorded no such complications after THA, but 21 patients cannot exclude them. Finally, the score was recorded by the treating team, who knew which operation had been performed.
 
 ### Safety and the longer term
 
@@ -128,17 +128,17 @@ The study is too small and too short to inform safety. No THA dislocated, but th
 
 ### Strengths and limitations
 
-The study was prospective, used one surgical approach and one follow-up schedule in both groups, and was confined to an age band that is common in Indian practice. Allocation was not randomised, the groups differed at baseline, and no adjustment was possible. Only patients who completed six months of follow-up were analysed, and the number lost or dead is not reported **[AQ3]**; complication rates are therefore minimum estimates. Fixation differed between the groups, and weight bearing was deferred in some patients **[AQ19]**.
+The study was prospective and was confined to an age band that is common in Indian practice. Allocation was not randomised, the groups differed at baseline, and no adjustment was possible. Only patients who completed six months of follow-up were analysed, and the number lost or dead is not reported **[AQ3]**; complication rates are therefore minimum estimates. Patients lost to follow-up may differ from those analysed, and the direction of any bias is unknown. Fixation differed between the groups, and weight bearing was deferred in some patients **[AQ19]**.
 
-The Harris Hip Score is clinician-rated, was recorded unblinded, and was analysed in bands without standard deviations **[AQ6]**. Early scores were higher, and the gain to six months smaller, than in comparable Indian studies [14,15]; we cannot exclude generous scoring at the early visits **[AQ22]**. No patient-reported measure was collected. Blood loss was an unblinded estimate, and transfusion, length of stay and cost were not recorded. Antibiotic prophylaxis lasted about two weeks and enoxaparin only until discharge; both were departmental routine and differ from current guidance. Two-thirds of patients were aged 65 to 70 years, and the results apply to patients fit for arthroplasty who attend follow-up at a public teaching hospital.
+The Harris Hip Score is clinician-rated, was recorded unblinded, and was analysed in bands without standard deviations **[AQ6]**. Early scores were higher, and the gain to six months smaller, than in comparable Indian studies [14,15]; we cannot exclude generous scoring at the early visits **[AQ22]**. No patient-reported measure was collected. Blood loss was an unblinded estimate, and transfusion, length of stay and cost were not recorded. Antibiotics were given for about two weeks and enoxaparin only until discharge; both differ from current guidance **[AQ25]**. Two-thirds of patients were aged 65 to 70 years, and the results apply to patients fit for arthroplasty who attend follow-up at a single public teaching hospital.
 
 ### Implications
 
-For a fit, active patient aged 55 to 70 years, our data do not conflict with guidance that THA may be considered. They do not show that it is the better operation. Cemented bipolar HA took less time, was associated with less bleeding, and was followed by scores 4.5 points lower in patients who were on average less fit. Where theatre time, blood and implant funds are limited, these costs of THA deserve weight. If THA is chosen, the guidelines favour a cemented stem; we used uncemented stems and cannot comment on their safety. A randomised comparison in this age group is needed, with the same fixation in both arms, patient-reported outcomes and at least five years of follow-up.
+For a fit, active patient aged 55 to 70 years, our data do not conflict with guidance that THA may be considered. They do not show that it is the better operation. Cemented bipolar HA took less time, was associated with less bleeding, and was followed by scores 4.5 points lower in patients who were on average less fit. Where theatre time and blood are limited, these costs of THA deserve weight. If THA is chosen, the guidelines favour a cemented stem; we used uncemented stems and cannot comment on their safety. A randomised comparison in this age group is needed, with the same fixation in both arms, patient-reported outcomes and at least five years of follow-up.
 
 ## Conclusion
 
-In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was followed by a Harris Hip Score 4.5 points higher at six months than cemented bipolar HA, with 14 minutes more operating time and about 90 mL more blood loss. The difference in score was smaller than the 10-point threshold used in a trial in this age group. The THA group was fitter at baseline, and fixation differed between the groups. The choice between the two procedures in this age group should remain individual until randomised evidence with longer follow-up is available.
+In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was followed by a Harris Hip Score 4.5 points higher at six months than cemented bipolar HA. It took 14 minutes longer and was associated with about 90 mL more blood loss. The difference in score was smaller than the 10-point threshold used in a trial in this age group. The THA group was fitter at baseline, and fixation differed between the groups. The choice between the procedures should remain individual until randomised evidence with longer follow-up is available.
 
 ## Declarations
 
@@ -209,7 +209,7 @@ In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was
 | BMI§: normal / overweight / obese I / obese II | 8 / 2 / 10 / 1 | 2 / 7 / 8 / 4 | – | 0.044 |
 | Occupation: retired / housewife / labourer / employed | 6 / 9 / 5 / 1 | 13 / 7 / 1 / 0 | – | 0.069 |
 
-THA, total hip arthroplasty; HA, bipolar hemiarthroplasty; BMI, body mass index. Fisher's exact test or Fisher–Freeman–Halton exact test. *Modified Kuppuswamy scale; the remaining patients were middle class. †Alone or with other conditions. ‡Short Portable Mental Status Questionnaire; the remaining patients had mild (one THA, four HA) or moderate (one HA) impairment. §Asia-Pacific categories: normal 18.5–22.9, overweight 23.0–24.9, obese I 25.0–29.9, obese II 30 kg/m² or more.
+THA, total hip arthroplasty; HA, bipolar hemiarthroplasty; BMI, body mass index. Fisher's exact test or Fisher–Freeman–Halton exact test. *Modified Kuppuswamy scale; the remaining patients were middle class. †Alone or with other conditions. ‡Short Portable Mental Status Questionnaire; the remaining patients had mild (one THA, four HA) or moderate (one HA) impairment. §Asia-Pacific categories: normal 18.5–22.9, overweight 23.0–24.9, obese I 25.0–29.9, obese II 30 kg/m² or more. –, not applicable.
 
 **Table 2.** Operative data and complications up to six months.
 
@@ -219,14 +219,14 @@ THA, total hip arthroplasty; HA, bipolar hemiarthroplasty; BMI, body mass index.
 | Operative time: 45–60 / 61–75 / 76–90 / 91–105 min, n | 0 / 7 / 10 / 4 | 4 / 14 / 3 / 0 | |
 | Estimated blood loss, mean (maximum), mL | 396 (730) | 305 (550) | <0.001 |
 | Blood loss: 201–300 / 301–400 / over 400 mL, n | 1 / 16 / 4 | 13 / 7 / 1 | |
-| Dislocation, n (%) | 0 | 1 (5) | 1.00 |
+| Dislocation, n (%) | 0 (0) | 1 (5) | 1.00 |
 | Limb-length discrepancy, n (%) | 1 (5) | 4 (19) | 0.34 |
 | Deep surgical-site infection, n | 0 | 0 | – |
 | Stem loosening, n | 0 | 0 | – |
 | Acetabular erosion, n | – | 0 | – |
 | Re-operation, n | 0 | 0 | – |
 
-THA, total hip arthroplasty; HA, bipolar hemiarthroplasty. Operative time and blood loss were compared with the exact permutation Mann–Whitney U test on the banded data (blood loss in the original 100 mL bands); complications with Fisher's exact test. One further patient had wound discharge treated with antibiotics **[AQ9: group]**.
+THA, total hip arthroplasty; HA, bipolar hemiarthroplasty. Operative time and blood loss were compared with the exact permutation Mann–Whitney U test on the banded data (blood loss in the original 100 mL bands); complications with Fisher's exact test; –, not applicable. One further patient had wound discharge treated with antibiotics **[AQ9: group]**.
 
 **Table 3.** Harris Hip Score at each visit.
 

@@ -5,7 +5,7 @@ The dissertation PDF is not stored here; only aggregate data transcribed from it
 
 ## Status
 
-Draft complete, reviewed by six agents, **not ready to submit** until the authors resolve the queries in
+Draft complete, reviewed in two rounds by eleven agents, **not ready to submit** until the authors resolve the queries in
 `manuscript/submission/author_queries.md` — above all the ethics-approval date (AQ1), patient flow (AQ3),
 how the operation was chosen (AQ4) and the patient-level master chart (AQ6).
 
@@ -23,7 +23,8 @@ also within the free-publication limits of Cureus (30 references, 10 authors). S
 | `literature/A1…A4_*.md` | PubMed-verified reference extracts, evidence synthesis, journal scouting. |
 | `manuscript/src/*.md`, `refs.json`, `build.py` | Manuscript sources with `[@key]` citations; the build numbers them and writes `out/`. |
 | `manuscript/out/` | `manuscript.md`, `manuscript_blinded.docx`, numbered sections. |
-| `manuscript/reviews/R1…R6_*.md` | Peer-review and audit reports on the first draft, and the STROBE checklist (prepared before revision; refresh it once the author queries are answered). |
+| `manuscript/reviews/R1…R6_*.md` | First-round peer reviews and audits (first draft). |
+| `manuscript/reviews/R7…R11_*.md` | Second-round checks of the revised draft: verification review, number audit, refreshed STROBE checklist, copy-edit, document-versus-repository diff. |
 | `manuscript/submission/` | Title page, cover letter, author queries. |
 
 ## Rebuild
@@ -50,3 +51,4 @@ in a Claude Code session: the larger model for reasoning, the small model for lo
 | Section writing | Orchestrator | `manuscript/src/` |
 | Content refinement (simulated peer review) | 2 large-model reviewers (statistics; clinical content and citation claims) and 4 small-model auditors (numbers, reference list, STROBE, copy-edit) | `manuscript/reviews/` |
 | Revision | Orchestrator applied the review findings: deterministic exact tests, a bounded confidence interval for the main result, softened claims, fuller peri-operative reporting, 13 citation sentences tightened | `manuscript/out/` |
+| Second refinement round | 1 large-model verifier (all first-round issues resolved or covered by queries; verdict: accept as a draft awaiting author answers) and 4 small-model checkers (108 numbers, 0 mismatches; STROBE refresh; copy-edit; document matches repository) | `manuscript/reviews/R7…R11` |

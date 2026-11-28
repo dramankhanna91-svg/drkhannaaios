@@ -43,8 +43,9 @@ HHS = Harris Hip Score.
   - Closed suction drain, removed when output <50 mL/day (usually day 2–3).
 - Blood loss: suction canister volume minus irrigation + visual gauze estimation
   (10x10 cm: 3/6/12 mL at 25/50/100 % saturation; 30x30 cm: 25/50/100 mL).
-- Post-operative: IV ceftriaxone-sulbactam 1.5 g twice daily 5–7 days (+ amikacin 500 mg up to 5 days),
-  then oral antibiotics until suture removal; enoxaparin 0.6 mL (60 mg) SC daily from day 1 until
+- Post-operative: IV ceftriaxone-sulbactam 1.5 g twice daily 5–7 days (+ amikacin 500 mg three times daily up to 5 days),
+  then oral amoxicillin-clavulanate 625 mg three times daily and linezolid 600 mg once daily until suture
+  removal (thesis p. 91; total course stated as 12-15 days); enoxaparin 0.6 mL (60 mg) SC daily from day 1 until
   discharge; quadriceps exercises same evening, high sitting day 1; weight bearing individualised
   (full weight bearing with walker from day 1, or delayed 3 weeks, depending on intra-operative fixation);
   posterior hip precautions for 6 months; discharge about day 5 after two dry dressings.

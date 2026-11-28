@@ -34,7 +34,7 @@ The level of evidence is given as II (prospective comparative study); if AQ1 or 
 
 ## Other discrepancies in the thesis, resolved in the draft
 
-- Occupation: the text says "6 female" labourers; the table says 2. The draft does not report occupation.
+- Occupation: the text says "6 female" labourers; the table says 2. The draft follows the table (Table 1).
 - Harris Hip Score at two weeks: the text says 16 hemiarthroplasty patients scored 76–80; Table 15 says 71–75. The draft follows the table, which agrees with the mean of 72.4.
 - Limb-length discrepancy: the text says 90% had none; 5 of 42 (12%) had lengthening, so 88% had none.
 - Comorbidity text ("13 patients hypertensive", "8 diabetic") describes the hemiarthroplasty group only; the draft uses the table.

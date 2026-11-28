@@ -1,6 +1,6 @@
 ## Conclusion
 
-In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was followed by a Harris Hip Score 4.5 points higher at six months than cemented bipolar HA. It took 14 minutes longer and was associated with about 90 mL more blood loss. The difference in score was smaller than the 10-point threshold used in a trial in this age group. The THA group was fitter at baseline, and fixation differed between the groups. The choice between the two procedures in this age group should remain individual until randomised evidence with longer follow-up is available.
+In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was followed by a Harris Hip Score 4.5 points higher at six months than cemented bipolar HA. It took 14 minutes longer and was associated with about 90 mL more blood loss. The difference in score was smaller than the 10-point threshold used in a trial in this age group. The THA group was fitter at baseline, and fixation differed between the groups. The choice between the procedures should remain individual until randomised evidence with longer follow-up is available.
 
 ## Declarations
 

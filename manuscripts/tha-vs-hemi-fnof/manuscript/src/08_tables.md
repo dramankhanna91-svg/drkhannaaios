@@ -34,7 +34,7 @@ THA, total hip arthroplasty; HA, bipolar hemiarthroplasty; BMI, body mass index.
 | Acetabular erosion, n | – | 0 | – |
 | Re-operation, n | 0 | 0 | – |
 
-THA, total hip arthroplasty; HA, bipolar hemiarthroplasty. Operative time and blood loss were compared with the exact permutation Mann–Whitney U test on the banded data (blood loss in the original 100 mL bands); complications with Fisher's exact test. One further patient had wound discharge treated with antibiotics **[AQ9: group]**. –, not applicable.
+THA, total hip arthroplasty; HA, bipolar hemiarthroplasty. Operative time and blood loss were compared with the exact permutation Mann–Whitney U test on the banded data (blood loss in the original 100 mL bands); complications with Fisher's exact test; –, not applicable. One further patient had wound discharge treated with antibiotics **[AQ9: group]**.
 
 **Table 3.** Harris Hip Score at each visit.
 

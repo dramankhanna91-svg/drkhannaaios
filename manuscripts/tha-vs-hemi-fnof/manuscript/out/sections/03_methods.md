@@ -12,7 +12,7 @@ The procedure was not randomised. It was chosen by the treating surgeons **[AQ4:
 
 ### Pre-operative assessment
 
-Fractures were classified on an anteroposterior pelvic radiograph according to Garden [17]. Pre-injury walking ability and activity level were recorded from the history **[AQ21: definitions]**. Skin traction of 2 to 5 kg was applied before surgery. Cognition was assessed with the Short Portable Mental Status Questionnaire [18], socio-economic class with the modified Kuppuswamy scale, and body mass index (BMI) with Asia-Pacific categories, which use lower cut-off values than the international classification [19].
+Fractures were classified on an anteroposterior pelvic radiograph according to Garden [17]. Pre-injury walking ability and activity level were recorded from the history **[AQ21: definitions]**. Skin traction of 2 to 5 kg was applied before surgery. Cognition was assessed with the Short Portable Mental Status Questionnaire [18] and socio-economic class with the modified Kuppuswamy scale. Body mass index (BMI) was grouped in Asia-Pacific categories, which are lower than the international cut-off values retained by a WHO consultation [19].
 
 ### Surgical technique
 
@@ -26,18 +26,18 @@ After surgery, patients received intravenous ceftriaxone–sulbactam 1.5 g twice
 
 ### Outcome measures
 
-Patients were reviewed at two weeks, one month, three months and six months. The main outcome was the Harris Hip Score (HHS; 0 to 100, higher scores indicating better function) [20] at six months. Scores were tabulated in five-point bands. As defined in the study proforma, a score of 70 or less was poor, 71 to 80 fair, 81 to 90 good and 91 to 100 excellent. This differs by one point from the conventional grading (80 to 89 good), which the banding did not allow us to apply **[AQ8]**.
+Patients were reviewed at two weeks, one month, three months and six months. The main outcome was the Harris Hip Score (HHS; 0 to 100, higher scores indicating better function) [20] at six months. Scores were tabulated in five-point bands. As defined in the study proforma, a score below 70 was poor, 71 to 80 fair, 81 to 90 good and 91 to 100 excellent. This differs by one point from the conventional grading (80 to 89 good), which the banding did not allow us to apply **[AQ8]**.
 
 Secondary outcomes were the HHS at the earlier visits, the Katz index of independence in activities of daily living at six months [21], operative time from skin incision to closure, and intra-operative blood loss. Blood loss was estimated from the suction volume, less the irrigation fluid, plus a visual estimate of swab saturation. Drain output was not included. Dislocation, surgical-site infection, limb-length discrepancy, stem loosening, acetabular erosion and re-operation were recorded at each visit **[AQ9: definitions and method of measuring limb length]**. Radiographs were taken at each visit **[AQ23]**.
 
 ### Bias
 
-Allocation and outcome assessment were not blinded. The HHS and the Katz index were recorded by the treating team, who knew which operation had been performed **[AQ20]**. The same approach, follow-up schedule and proforma were used in both groups.
+Allocation and outcome assessment were not blinded. The HHS and the Katz index were recorded by the treating team, who knew which operation had been performed **[AQ20]**. The same approach, follow-up schedule and proforma were used in both groups. Selection bias was not addressed by design.
 
 ### Statistical analysis
 
 Patient-level data were not available for this analysis; all tests were computed from the frequency tables of the dissertation **[AQ6]**. Categorical variables were compared with Fisher's exact test, or the Fisher–Freeman–Halton exact test for more than two categories. Baseline balance was also summarised with standardised differences; values above 0.2 were taken to indicate imbalance. Differences in proportions are given with Newcombe 95% confidence intervals (CI).
 
-Operative time, blood loss and HHS had been tabulated in ordered bands, which were compared with an exact permutation form of the Mann–Whitney U test, using mid-ranks for ties. These p values test a shift in band distribution, not a difference in means. Group means are reported without standard deviations. For the six-month HHS we derived the largest standard deviation compatible with the band counts and reported means, which gives the widest possible 95% CI for the difference in means.
+Operative time, blood loss and HHS had been tabulated in ordered bands, which were compared with an exact permutation form of the Mann–Whitney U test, using mid-ranks for ties. These p values test a shift in band distribution, not a difference in means. Group means are reported without standard deviations. For the six-month HHS we derived the largest standard deviation compatible with the band counts, reported means and whole-number scores. The resulting Welch interval, centred on the reported difference, is the widest possible 95% CI.
 
-The protocol did not name a primary outcome **[AQ17]**; we took the six-month HHS as the main comparison. All other comparisons are exploratory and unadjusted for multiplicity. Each visit was analysed separately. No adjustment for baseline imbalance and no sensitivity analysis was attempted because of the sample size. Analyses were performed with Python 3.11 and SciPy 1.17.
+The dissertation did not name a primary outcome **[AQ17]**; we took the six-month HHS as the main comparison. All other comparisons are exploratory and unadjusted for multiplicity. No adjustment for baseline imbalance and no sensitivity analysis was attempted because of the sample size. Analyses were performed with Python 3.11 and SciPy 1.17.
