@@ -16,7 +16,7 @@
 
 **Corresponding author [AQ15]:** Name; postal address; e-mail; telephone
 
-**Word count:** abstract 245; main text about 3,045 (Introduction to Conclusion, excluding in-text citations and query markers; to be re-counted after the open queries are resolved). **Tables:** 3. **Figures:** 2 (3 if radiographs are supplied). **References:** 28.
+**Word count:** abstract 245; main text about 2,998 (Introduction to Conclusion, excluding in-text citations and query markers; to be re-counted after the open queries are resolved). **Tables:** 3. **Figures:** 2 (3 if radiographs are supplied). **References:** 28.
 
 **Level of evidence:** II (prospective comparative study)
 
