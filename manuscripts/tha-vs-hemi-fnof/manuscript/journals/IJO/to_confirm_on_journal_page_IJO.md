@@ -4,22 +4,23 @@ Status: the journal's submission-guidelines page could not be read (it returns o
 
 | # | Item | What the package assumes (not verified) | What the page says |
 |---|---|---|---|
-| 1 | Article type for a prospective comparative study | "Original article" | |
-| 2 | Main-text word limit | Main text about 2,998 words | |
-| 3 | Abstract word limit and headings | 245 words, or 249 with the level-of-evidence line; Background / Methods / Results / Conclusions | |
+| 1 | Article type for a comparative cohort study (partly retrospective) | "Original article" | |
+| 2 | Main-text word limit | Main text 2,999 words | |
+| 3 | Abstract word limit and headings | 249 words including the level-of-evidence line; Background / Methods / Results / Conclusions | |
 | 4 | Number of keywords | 6 | |
-| 5 | Limits on references, tables, figures and authors | 28 references; 3 tables; 2 figures; 2 named authors (list to be completed, AQ15) | |
+| 5 | Limits on references, tables, figures and authors | 28 references; 3 tables; 2 figures; 3 named authors | |
 | 6 | Citation and reference-list style | Numbered, square brackets, six authors then et al. | |
 | 7 | Is review double-blind, and is a separate title page needed? | Blinded manuscript plus separate title page supplied | |
 | 8 | Wording required for ethics approval; must approval precede the study? | Committee, protocol number and date on title page; see AQ1 | |
 | 9 | Trial-registration (CTRI) policy for non-randomised studies | Stated as observational, not registered (AQ13) | |
 | 10 | Reporting checklist (STROBE) upload | STROBE draft checklist exists in manuscript/submission/ | |
-| 11 | Level-of-evidence statement | "Level of evidence: II" in abstract and title page | |
+| 11 | Level-of-evidence statement | "Level of evidence: III" in abstract and title page | |
 | 12 | Figure formats and resolution | Not prepared for any format | |
 | 13 | Publication cost: subscription route, and open-access charge | Unknown | |
 | 14 | Policy on dissertation-derived manuscripts | Disclosed on title page and in cover letter | |
 | 15 | AI-use declaration | Declared under Statements and Declarations (AQ16) | |
 | 16 | STROBE checklist | The checklist in manuscript/submission/ is a draft and must be completed before it is attached | |
+| 17 | Does the journal accept a cohort in which patients operated on before ethics approval were included retrospectively? The approval letter and the dates must be consistent (AQ1). | Stated in Methods, Declarations, title page and cover letter | |
 
 ## Note from the journal scout
 
