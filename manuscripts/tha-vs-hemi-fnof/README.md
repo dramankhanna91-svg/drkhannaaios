@@ -6,11 +6,9 @@ The dissertation PDF is not stored here; only aggregate data transcribed from it
 ## Status
 
 Draft complete on patient-level data, reviewed in four rounds by nineteen agents, **not ready to submit** until the authors resolve the queries in
-`manuscript/submission/author_queries.md` — above all the dates of the operations (AQ1) and the patient-flow numbers (AQ3).
+`manuscript/submission/author_queries.md` — above all the dates of the operations (AQ1) and the patient-flow numbers (AQ3) (AQ27: patient names in the master chart and the AI declaration).
 
-Target format: Journal of Clinical Orthopaedics and Trauma (3,000 words, structured abstract, STROBE);
-also within the free-publication limits of Cureus (30 references, 10 authors). See
-`literature/A4_journal_scout.md` for the ranking and what could not be verified.
+Target journals chosen by the authors: Indian Journal of Orthopaedics, Malaysian Orthopaedic Journal and Revista Brasileira de Ortopedia. A package for each is in `manuscript/journals/{IJO,MOJ,RBO}/`. The Malaysian and Brazilian rules were read from the journals' own pages (`literature/A6`, `A7`); the Indian journal's page could not be read, so that package is provisional (`journals/IJO/to_confirm_on_journal_page_IJO.md`).
 
 ## Layout
 
@@ -26,14 +24,17 @@ also within the free-publication limits of Cureus (30 references, 10 authors). S
 | `manuscript/reviews/R1…R6_*.md` | First-round peer reviews and audits (first draft). |
 | `manuscript/reviews/R7…R11_*.md` | Second-round checks of the revised draft: verification review, number audit, refreshed STROBE checklist, copy-edit, document-versus-repository diff. |
 | `manuscript/submission/` | Title page, cover letter, author queries. |
+| `manuscript/journals/IJO, MOJ, RBO` | Journal-specific manuscript, title page, cover letter and checklist |
+| `manuscript/reviews/R12…R17_*.md` | Patient-level recomputation, audits, copy-edit, and verification of the three journal packages |
+| `literature/A5…A8_*.md` | Journal guidelines and verbatim guideline wording (NICE, AAOS) |
 
 ## Rebuild
 
 ```bash
 bash tools/setup_paper_orchestra.sh
 PY=tools/paper-orchestra/.venv/bin/python
-$PY manuscripts/tha-vs-hemi-fnof/analysis/stats.py
-$PY manuscripts/tha-vs-hemi-fnof/analysis/figures.py
+$PY manuscripts/tha-vs-hemi-fnof/analysis/patient_level.py manuscripts/tha-vs-hemi-fnof/private/master_chart_deidentified.csv
+$PY manuscripts/tha-vs-hemi-fnof/analysis/figures.py manuscripts/tha-vs-hemi-fnof/private/master_chart_deidentified.csv
 python3 manuscripts/tha-vs-hemi-fnof/manuscript/build.py     # needs pandoc for the .docx
 ```
 
@@ -53,3 +54,4 @@ in a Claude Code session: the larger model for reasoning, the small model for lo
 | Revision | Orchestrator applied the review findings: deterministic exact tests, a bounded confidence interval for the main result, softened claims, fuller peri-operative reporting, 13 citation sentences tightened | `manuscript/out/` |
 | Second refinement round | 1 large-model verifier (all first-round issues resolved or covered by queries; verdict: accept as a draft awaiting author answers) and 4 small-model checkers (108 numbers, 0 mismatches; STROBE refresh; copy-edit; document matches repository) | `manuscript/reviews/R7…R11` |
 | Patient-level re-analysis | Orchestrator re-analysed the master chart; 1 large-model verifier recomputed about 270 values independently (all reproduced) and 3 small-model agents audited numbers and language; 3 small-model agents looked up the authors' three chosen journals | `analysis/`, `manuscript/reviews/R12…R14`, `literature/A5…A7` |
+| Journal packages | 3 mid-size-model agents built the Indian, Malaysian and Brazilian versions; 3 small-model agents verified each against the base; fixes applied by mid-size-model agents | `manuscript/journals/`, `manuscript/reviews/R15…R17` |
