@@ -143,6 +143,11 @@ binary(T.hhs_6m >= 80, H.hhs_6m >= 80, "HHS >= 80 at 6 months (good, conventiona
 binary(T.hhs_6m >= 81, H.hhs_6m >= 81, "HHS >= 81 at 6 months (thesis band)")
 binary(T.hhs_6m >= 90, H.hhs_6m >= 90, "HHS >= 90 at 6 months (excellent)")
 binary(T.katz.eq("A"), H.katz.eq("A"), "Katz index A")
+for col, label in [("Bone cement impant syndrome", "Bone cement implantation syndrome"),
+                   ("Femoral strom loosening", "Femoral stem loosening"),
+                   ("Acetabular erosions", "Acetabular erosion"), ("Revision surgery", "Revision surgery")]:
+    ev = ~raw[col].str.strip().str.lower().isin(["no", "clean", ""])
+    binary(ev[d.group == "THA"], ev[d.group == "HA"], label + " (chart column)")
 
 def exact_ffh_p(a, b):
     """Fisher-Freeman-Halton exact p for a 2 x k table by full enumeration (deterministic)."""
@@ -178,7 +183,7 @@ for name, f in {
     "adjusted + walking unaided + intact cognition": "hhs_6m ~ tha + any_comorb + high_activity + age + female + unaided + intact",
 }.items():
     dd = d.assign(intact=d.cognition.eq("Intact"))
-    m = smf.ols(f, data=dd.astype({k: int for k in ["any_comorb", "high_activity", "female", "unaided", "intact"]})).fit(cov_type="HC3")
+    m = smf.ols(f, data=dd.astype({k: int for k in ["any_comorb", "high_activity", "female", "unaided", "intact"]})).fit(cov_type="HC3", use_t=True)
     ci = m.conf_int().loc["tha"]
     models[name] = {"difference": round(m.params["tha"], 2), "ci95": [round(ci[0], 2), round(ci[1], 2)],
                     "p": float(f"{m.pvalues['tha']:.2g}")}

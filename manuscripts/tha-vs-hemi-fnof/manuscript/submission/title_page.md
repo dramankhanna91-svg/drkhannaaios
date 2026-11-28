@@ -1,8 +1,8 @@
 # Title page
 
-**Title:** Early outcomes of uncemented total hip arthroplasty versus cemented bipolar hemiarthroplasty for femoral neck fracture in patients aged 55 to 70 years: a prospective non-randomised comparative study
+**Title:** Early outcomes of uncemented total hip arthroplasty versus cemented hemiarthroplasty for femoral neck fracture in patients aged 55 to 70 years: a prospective non-randomised comparative study
 
-**Running title:** THA versus bipolar hemiarthroplasty at 55 to 70 years
+**Running title:** THA versus hemiarthroplasty at 55 to 70 years
 
 **Article type:** Original article (full-length article)
 
@@ -16,13 +16,13 @@
 
 **Corresponding author [AQ15]:** Name; postal address; e-mail; telephone
 
-**Word count:** abstract 298; main text 2,994. **Tables:** 3. **Figures:** 2 (3 if radiographs are supplied). **References:** 29.
+**Word count:** abstract 299; main text 2,998. **Tables:** 3. **Figures:** 2 (3 if radiographs are supplied). **References:** 28.
 
 **Level of evidence:** II
 
-**Ethics approval:** Research Review Committee-1, Government Medical College, Surat; protocol No. 1214/24; approval No. GMCS/STU/RRC-1/Approval/18465/25 [AQ1: date]
+**Ethics approval:** Research Review Committee-1, Government Medical College, Surat; protocol No. 1214/24; approved 24 September 2024 (letter No. GMCS/STU/RRC-1/Approval/18465/25)
 
-**Trial registration:** [AQ13]
+**Trial registration:** Observational study; not registered [AQ13: confirm]
 
 **Funding:** None [AQ14]. **Conflict of interest:** None declared [AQ14].
 

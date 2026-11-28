@@ -5,9 +5,8 @@ The dissertation PDF is not stored here; only aggregate data transcribed from it
 
 ## Status
 
-Draft complete, reviewed in two rounds by eleven agents, **not ready to submit** until the authors resolve the queries in
-`manuscript/submission/author_queries.md` — above all the ethics-approval date (AQ1), patient flow (AQ3),
-how the operation was chosen (AQ4) and the patient-level master chart (AQ6).
+Draft complete on patient-level data, reviewed in four rounds by nineteen agents, **not ready to submit** until the authors resolve the queries in
+`manuscript/submission/author_queries.md` — above all the dates of the operations (AQ1) and the patient-flow numbers (AQ3).
 
 Target format: Journal of Clinical Orthopaedics and Trauma (3,000 words, structured abstract, STROBE);
 also within the free-publication limits of Cureus (30 references, 10 authors). See
@@ -18,7 +17,8 @@ also within the free-publication limits of Cureus (30 references, 10 authors). S
 | Path | Contents |
 | --- | --- |
 | `raw_materials/idea.md`, `experimental_log.md` | PaperOrchestra inputs. The log is the single source of truth for every study number. |
-| `analysis/stats.py`, `results.md`, `results.json` | Exact tests recomputed from the aggregate tables. |
+| `analysis/patient_level.py`, `results_patient_level.md/.json` | Current analysis, from the de-identified master chart (the chart itself is kept out of the repository in `private/`). |
+| `analysis/stats.py`, `results.md`, `results.json` | Superseded: exact tests from the thesis tables, before the master chart arrived. |
 | `analysis/figures.py`, `figures/` | Figures 1 and 2 at 600 dpi (PNG and TIFF). |
 | `literature/A1…A4_*.md` | PubMed-verified reference extracts, evidence synthesis, journal scouting. |
 | `manuscript/src/*.md`, `refs.json`, `build.py` | Manuscript sources with `[@key]` citations; the build numbers them and writes `out/`. |
@@ -52,3 +52,4 @@ in a Claude Code session: the larger model for reasoning, the small model for lo
 | Content refinement (simulated peer review) | 2 large-model reviewers (statistics; clinical content and citation claims) and 4 small-model auditors (numbers, reference list, STROBE, copy-edit) | `manuscript/reviews/` |
 | Revision | Orchestrator applied the review findings: deterministic exact tests, a bounded confidence interval for the main result, softened claims, fuller peri-operative reporting, 13 citation sentences tightened | `manuscript/out/` |
 | Second refinement round | 1 large-model verifier (all first-round issues resolved or covered by queries; verdict: accept as a draft awaiting author answers) and 4 small-model checkers (108 numbers, 0 mismatches; STROBE refresh; copy-edit; document matches repository) | `manuscript/reviews/R7…R11` |
+| Patient-level re-analysis | Orchestrator re-analysed the master chart; 1 large-model verifier recomputed about 270 values independently (all reproduced) and 3 small-model agents audited numbers and language; 3 small-model agents looked up the authors' three chosen journals | `analysis/`, `manuscript/reviews/R12…R14`, `literature/A5…A7` |

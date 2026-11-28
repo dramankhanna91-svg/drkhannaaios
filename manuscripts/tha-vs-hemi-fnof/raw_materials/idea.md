@@ -1,7 +1,7 @@
 # Idea / framing document (PaperOrchestra "idea" input)
 
 ## Working title
-Early outcomes of uncemented total hip arthroplasty versus cemented bipolar hemiarthroplasty for
+Early outcomes of uncemented total hip arthroplasty versus cemented hemiarthroplasty for
 femoral neck fracture in patients aged 55 to 70 years: a prospective non-randomised comparative study
 
 ## Clinical question

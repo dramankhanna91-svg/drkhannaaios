@@ -4,7 +4,7 @@ In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was
 
 ## Declarations
 
-**Ethics approval and consent.** The study was approved by the institutional ethics committee of Government Medical College, Surat (Research Review Committee-1; protocol No. 1214/24; approval No. GMCS/STU/RRC-1/Approval/18465/25) at its meeting on 24 September 2024 **[AQ1: confirm that the first patient was enrolled after this date]**. Written informed consent was obtained from all participants. **[AQ13: state the CTRI registration number, or state that the study was observational and not registered.]**
+**Ethics approval and consent.** The study was approved by the institutional ethics committee of Government Medical College, Surat (Research Review Committee-1; protocol No. 1214/24; approval No. GMCS/STU/RRC-1/Approval/18465/25) at its meeting on 24 September 2024 **[AQ1: confirm that the first patient was enrolled after this date]**. Written informed consent was obtained from all participants. The operation was chosen in routine care, so the study was observational and was not registered as a trial **[AQ13: confirm]**.
 
 **Funding.** This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors **[AQ14: confirm]**.
 
@@ -16,6 +16,6 @@ In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was
 
 **Previous presentation.** This article is based on the dissertation submitted by the first author to Veer Narmad South Gujarat University, Surat, for the degree of MS (Orthopaedics), 2026.
 
-**Use of artificial intelligence.** An artificial-intelligence assistant (Claude, Anthropic) was used to re-analyse the tabulated study data, search and verify the literature, and draft the manuscript. The authors reviewed and edited all content and take full responsibility for it **[AQ16: confirm or amend to describe the actual use]**.
+**Use of artificial intelligence.** An artificial-intelligence assistant (Claude, Anthropic) was used to analyse the study data, search and verify the literature, and draft the manuscript. The authors reviewed and edited all content and take full responsibility for it **[AQ16: confirm or amend to describe the actual use]**.
 
 **Acknowledgements.** **[AQ15: optional.]**

@@ -2,17 +2,17 @@
 
 ### Study design and setting
 
-This prospective, non-randomised comparative study was conducted at a government tertiary-care teaching hospital in western India **[AQ1: dates of the first and last operation; the dissertation gives September 2023 to January 2026, which begins before ethics approval]**. The institutional ethics committee approved the protocol on 24 September 2024 (Research Review Committee-1, Government Medical College, Surat; protocol No. 1214/24; approval No. GMCS/STU/RRC-1/Approval/18465/25), and every participant gave written informed consent. The report follows the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement for cohort studies [16].
+This prospective, non-randomised comparative study was conducted in one orthopaedic unit of a government tertiary-care teaching hospital in western India **[AQ1: dates of the first and last operation; the dissertation gives September 2023 to January 2026, which begins before ethics approval]**. The institutional ethics committee approved the protocol on 24 September 2024 (Research Review Committee-1, Government Medical College, Surat; protocol No. 1214/24; approval No. GMCS/STU/RRC-1/Approval/18465/25), and every participant gave written informed consent. The report follows the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement for cohort studies [16].
 
 ### Participants
 
-Patients aged 55 to 70 years with an intracapsular fracture of the femoral neck who were medically fit for surgery were eligible. Patients with an ipsilateral lower-limb fracture, an acetabular fracture or a spinal injury were excluded. The analysis was restricted to patients who completed the six-month visit **[AQ3: number enrolled, and number lost or died in each group]**. The analysed cohort comprised 42 patients: 21 treated with THA and 21 with HA **[AQ18: whether enrolment was consecutive and how equal groups arose]**. No formal sample-size calculation was performed.
+Patients aged 55 to 70 years with an intracapsular fracture of the femoral neck who were medically fit for surgery were eligible. Patients with an ipsilateral lower-limb fracture, an acetabular fracture or a spinal injury were excluded. The cohort was the sample planned for the dissertation: the first 21 patients treated with THA and the first 21 treated with HA who completed the six-month visit **[AQ3: number operated on in the period, and number lost or died before six months in each group]**. No formal sample-size calculation was performed.
 
-The procedure was not randomised. It was chosen by the treating surgeons **[AQ4: state the criteria used, e.g. pre-injury activity, comorbidity, cognition, patient preference]**.
+The procedure was not randomised. The operating surgeon chose it on clinical grounds in the course of routine care **[AQ4: confirm the grounds, e.g. pre-injury activity, comorbidity, cognition]**.
 
 ### Pre-operative assessment
 
-Fractures were classified on an anteroposterior pelvic radiograph according to Garden [17]. Pre-injury walking ability and activity level were recorded from the history **[AQ21: definitions]**. Skin traction of 2 to 5 kg was applied before surgery. Cognition was assessed with the Short Portable Mental Status Questionnaire [18] and socio-economic class with the modified Kuppuswamy scale. Body mass index (BMI) was grouped in Asia-Pacific categories, which are lower than the international cut-off values retained by a WHO consultation [19].
+Fractures were classified on an anteroposterior pelvic radiograph according to Garden [17]. Pre-injury walking ability and activity level were recorded from the history **[AQ21: definitions]**. Cognition was assessed with the Short Portable Mental Status Questionnaire [18] and socio-economic class with the modified Kuppuswamy scale.
 
 ### Surgical technique
 
@@ -26,9 +26,9 @@ After surgery, patients received intravenous ceftriaxone–sulbactam 1.5 g twice
 
 ### Outcome measures
 
-Patients were reviewed at two weeks, one month, three months and six months. The main outcome was the Harris Hip Score (HHS; 0 to 100, higher scores indicating better function) [20] at six months. A score of 90 to 100 was graded excellent, 80 to 89 good, 70 to 79 fair and below 70 poor.
+Patients were reviewed at two weeks, one month, three months and six months. The main outcome was the Harris Hip Score (HHS; 0 to 100, higher scores indicating better function) [19] at six months. A score of 90 to 100 was graded excellent, 80 to 89 good, 70 to 79 fair and below 70 poor.
 
-Secondary outcomes were the HHS at the earlier visits, the Katz index of independence in activities of daily living at six months [21], operative time from skin incision to closure, and intra-operative blood loss. Blood loss was estimated from the suction volume, less the irrigation fluid, plus a visual estimate of swab saturation. Drain output was not included. Dislocation, surgical-site infection, limb-length discrepancy, stem loosening, acetabular erosion and re-operation were recorded at each visit **[AQ9: definitions and method of measuring limb length]**. Radiographs were taken at each visit **[AQ23]**.
+Secondary outcomes were the HHS at the earlier visits, the Katz index of independence in activities of daily living at six months [20], operative time from skin incision to closure, and intra-operative blood loss. Blood loss was estimated from the suction volume, less the irrigation fluid, plus a visual estimate of swab saturation. Drain output was not included. Dislocation, surgical-site infection, limb-length discrepancy, stem loosening, acetabular erosion and re-operation were recorded at each visit **[AQ9: definitions and method of measuring limb length]**. Radiographs were taken at each visit **[AQ23]**.
 
 ### Bias
 
@@ -36,6 +36,6 @@ Allocation and outcome assessment were not blinded. The HHS and the Katz index w
 
 ### Statistical analysis
 
-Continuous variables are presented as mean (SD) and were compared with Welch's t test. Differences in means are given with 95% confidence intervals (CI). Blood loss was skewed, so it is also given as median (interquartile range) and was compared with the Mann–Whitney U test. Categorical variables were compared with Fisher's exact test, or the Fisher–Freeman–Halton exact test for more than two categories. Differences in proportions are given with Newcombe 95% CI. Baseline balance was also summarised with standardised differences; values above 0.2 were taken to indicate imbalance.
+Continuous variables are presented as mean (standard deviation [SD]) and were compared with Welch's t test. Differences in means are given with 95% confidence intervals (CI). Blood loss was skewed, so it is also given as median (interquartile range) and was compared with the Mann–Whitney U test. Categorical variables were compared with Fisher's exact test, or the Fisher–Freeman–Halton exact test for more than two categories. Differences in proportions are given with Newcombe 95% CI. Baseline balance was also summarised with standardised differences; values above 0.2 were taken to indicate imbalance.
 
-The dissertation did not name a primary outcome **[AQ17]**; we took the six-month HHS as the main comparison. All other comparisons are exploratory and unadjusted for multiplicity. Two sensitivity analyses were performed. First, the six-month difference was adjusted for comorbidity, pre-injury activity, age and sex by linear regression with robust standard errors. Second, each patient's gain in HHS from two weeks to six months was compared between the groups. Analyses were performed with Python 3.11, SciPy 1.17 and statsmodels 0.15.
+The dissertation did not name a primary outcome **[AQ17]**; we took the six-month HHS as the main comparison. All other comparisons are exploratory and unadjusted for multiplicity. Two sensitivity analyses are reported. First, the six-month difference was adjusted for comorbidity, pre-injury activity, age and sex by linear regression with heteroscedasticity-consistent (HC3) standard errors. Second, each patient's gain in HHS from two weeks to six months was compared between the groups. Analyses were performed with Python 3.11, SciPy 1.17 and statsmodels 0.15.

@@ -9,7 +9,7 @@
 | Body mass index, mean (SD), kg/m² | 24.6 (2.8) | 26.0 (3.6) | 0.45 | 0.16 |
 | Low socio-economic class* | 17 (81) | 19 (90) | 0.27 | 0.66 |
 | Low-energy fall | 20 (95) | 21 (100) | 0.32 | 1.00 |
-| Any systemic comorbidity | 8 (38) | 16 (76) | 0.83 | 0.028 |
+| Any systemic comorbidity§ | 8 (38) | 16 (76) | 0.83 | 0.028 |
 | Hypertension† | 6 (29) | 13 (62) | 0.71 | 0.062 |
 | Diabetes mellitus† | 3 (14) | 8 (38) | 0.56 | 0.16 |
 | Walking without support before injury | 20 (95) | 16 (76) | 0.57 | 0.18 |
@@ -18,7 +18,7 @@
 | Displaced fracture (Garden III or IV) | 18 (86) | 19 (90) | 0.15 | 1.00 |
 | Occupation: retired / housewife / labourer / employed | 5 / 10 / 5 / 1 | 13 / 7 / 1 / 0 | – | 0.042 |
 
-THA, total hip arthroplasty; HA, hemiarthroplasty. Welch's t test for means; Fisher's exact test or Fisher–Freeman–Halton exact test for counts. *Modified Kuppuswamy scale; the remaining patients were middle class. †Alone or with other conditions. ‡Short Portable Mental Status Questionnaire; the remaining patients had mild (one THA, two HA) or moderate (four HA) impairment. –, not applicable.
+THA, total hip arthroplasty; HA, hemiarthroplasty. Welch's t test for means; Fisher's exact test or Fisher–Freeman–Halton exact test for counts. *Modified Kuppuswamy scale; the remaining patients were middle class. †Alone or with other conditions. ‡Short Portable Mental Status Questionnaire; the remaining patients had mild (one THA, two HA) or moderate (four HA) impairment. §Includes one HA patient with past tuberculosis only. SD, standard deviation; –, not applicable.
 
 **Table 2.** Operative data and complications up to six months.
 
@@ -35,7 +35,7 @@ THA, total hip arthroplasty; HA, hemiarthroplasty. Welch's t test for means; Fis
 | Acetabular erosion, n | – | 0 | – | – |
 | Re-operation, n | 0 | 0 | – | – |
 
-THA, total hip arthroplasty; HA, hemiarthroplasty; CI, confidence interval; IQR, interquartile range. Differences are THA minus HA, in the units of the row or in percentage points. Welch's t test for means, Mann–Whitney U test for medians, Fisher's exact test for counts. –, not applicable.
+THA, total hip arthroplasty; HA, hemiarthroplasty; SD, standard deviation; CI, confidence interval; IQR, interquartile range. Differences are THA minus HA, in the units of the row or in percentage points. Welch's t test for means, Mann–Whitney U test for the median row, Fisher's exact test for counts. –, not applicable.
 
 **Table 3.** Harris Hip Score at each visit. Values are mean (SD).
 
@@ -47,7 +47,7 @@ THA, total hip arthroplasty; HA, hemiarthroplasty; CI, confidence interval; IQR,
 | 6 months (main outcome) | 82.5 (1.7) | 78.6 (2.6) | 3.9 (2.5 to 5.3) | <0.001 |
 | Gain, 2 weeks to 6 months | 5.9 (1.1) | 5.6 (1.0) | 0.3 (−0.3 to 1.0) | 0.32 |
 
-THA, total hip arthroplasty; HA, hemiarthroplasty; CI, confidence interval. Differences are THA minus HA; Welch's t test.
+THA, total hip arthroplasty; HA, hemiarthroplasty; SD, standard deviation; CI, confidence interval. Differences are THA minus HA; Welch's t test.
 
 ## Figure legends
 

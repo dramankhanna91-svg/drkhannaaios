@@ -39,6 +39,10 @@
 | HHS >= 81 at 6 months (thesis band) | 20 (95) | 4 (19) | 76.2 (48.6 to 88.2) | 7.2e-07 | 2.41 |
 | HHS >= 90 at 6 months (excellent) | 0 (0) | 0 (0) | 0.0 (-15.5 to 15.5) | 1.0 | 0.0 |
 | Katz index A | 21 (100) | 19 (90) | 9.5 (-7.4 to 28.9) | 0.49 | 0.46 |
+| Bone cement implantation syndrome (chart column) | 0 (0) | 0 (0) | 0.0 (-15.5 to 15.5) | 1.0 | 0.0 |
+| Femoral stem loosening (chart column) | 0 (0) | 0 (0) | 0.0 (-15.5 to 15.5) | 1.0 | 0.0 |
+| Acetabular erosion (chart column) | 0 (0) | 0 (0) | 0.0 (-15.5 to 15.5) | 1.0 | 0.0 |
+| Revision surgery (chart column) | 0 (0) | 0 (0) | 0.0 (-15.5 to 15.5) | 1.0 | 0.0 |
 
 ## Categorical variables (THA, HA counts)
 
@@ -52,9 +56,9 @@
 
 | Model | Difference (95% CI) | p |
 |---|---|---|
-| unadjusted | 3.9 (2.55 to 5.26) | 1.8e-08 |
-| adjusted (comorbidity, activity, age, sex) | 3.22 (1.74 to 4.7) | 1.9e-05 |
-| adjusted + walking unaided + intact cognition | 3.07 (1.5 to 4.63) | 0.00012 |
+| unadjusted | 3.9 (2.5 to 5.31) | 1.6e-06 |
+| adjusted (comorbidity, activity, age, sex) | 3.22 (1.69 to 4.75) | 0.00014 |
+| adjusted + walking unaided + intact cognition | 3.07 (1.44 to 4.69) | 0.00051 |
 
 - Implants: {('HA', 'Bipolar'): 20, ('HA', 'Unipolar'): 1, ('THA', 'THA'): 21}
 - Bipolar only (unipolar hemiarthroplasty excluded): {'n_HA': 20, 'HA_mean': np.float64(78.75), 'diff': np.float64(3.73), 'welch_p': 4.1e-06}
