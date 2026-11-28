@@ -174,3 +174,35 @@ Index A (independent in all six functions): THA 21/21, HA 19/21; index B: THA 0,
 - Lower revision or acetabular erosion with THA: zero events in both groups at 6 months; follow-up too short.
 - "Patient satisfaction", range of motion, pain scores, cost: not measured or not reported.
 - Reduced "cement-related complications": no events reported in either group.
+
+## Author's answers to the queries (28 November 2026)
+
+| Query | Answer as written |
+| --- | --- |
+| AQ1 | As it is both retro + prospective data and study 1 st patient was enrolled in 2023 |
+| AQ2 | Yes first sept 2023-jan 2026 |
+| AQ3 | Around 50 were assessed and out of them 42 operated no one is excluded none and no one lost to follow up or died |
+| AQ4 | Yes on baisi of clinical grounds |
+| AQ5 | Yes, we only included cemented HRA |
+| AQ6 | ok |
+| AQ7 | ok |
+| AQ8 | Yes it is right |
+| AQ9 | Post op day 10, Closed reduction. Only serous no culture positive |
+| AQ10 | No such |
+| AQ11 | Not having data |
+| AQ12 | Not needed |
+| AQ13 | (blank) |
+| AQ14 | No fund |
+| AQ15 | Dr HESH ALPESHKUMAR DARJI (M.S. ORTHOPAEDICS), SENIOR RESIDENT, GMC SURAT, GUJARAT. Dr ASMI PATEL CLINICAL PHYSIOTHERAPIST, SITA HOSPITAL, SURAT, GUJARAT. DR JIGNESH PATEL, PROFESSOR (M.S. ORTHOPAEDICS) GMC SURAT, GUJARAT. |
+| AQ16 | YES |
+| AQ17 | YES |
+| AQ18 | TARGET PER GROUP |
+| AQ19 | NO ON POST OP DAY 2. NONE WERE DEFFEREED |
+| AQ20 | MY SELF RECORDED SCORE. OPERATED BY DR JIGNESH PATEL PROFESSOR, MS ORTHOPAEDICS. FOR BOTH |
+| AQ21 | YES AVAILABLE |
+| AQ22 | ?? |
+| AQ23 | Not analysed |
+| AQ24 | no |
+| AQ25 | The routine doses and yesthis drugs |
+
+The form returned was the first version (25 queries), so AQ26 and AQ27 were not answered. On AQ8 the manuscript keeps the 80–89 band for a good result: the master chart's own grading column gives the same counts (20 of 21 and 5 of 21).
