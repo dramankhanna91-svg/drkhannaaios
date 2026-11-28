@@ -17,7 +17,7 @@
 | BMI§: normal / overweight / obese I / obese II | 8 / 2 / 10 / 1 | 2 / 7 / 8 / 4 | – | 0.044 |
 | Occupation: retired / housewife / labourer / employed | 6 / 9 / 5 / 1 | 13 / 7 / 1 / 0 | – | 0.069 |
 
-THA, total hip arthroplasty; HA, bipolar hemiarthroplasty; BMI, body mass index. Fisher's exact test or Fisher–Freeman–Halton exact test. *Modified Kuppuswamy scale; the remaining patients were middle class. †Alone or with other conditions. ‡Short Portable Mental Status Questionnaire; the remaining patients had mild (one THA, four HA) or moderate (one HA) impairment. §Asia-Pacific categories: normal 18.5–22.9, overweight 23.0–24.9, obese I 25.0–29.9, obese II 30 kg/m² or more.
+THA, total hip arthroplasty; HA, bipolar hemiarthroplasty; BMI, body mass index. Fisher's exact test or Fisher–Freeman–Halton exact test. *Modified Kuppuswamy scale; the remaining patients were middle class. †Alone or with other conditions. ‡Short Portable Mental Status Questionnaire; the remaining patients had mild (one THA, four HA) or moderate (one HA) impairment. §Asia-Pacific categories: normal 18.5–22.9, overweight 23.0–24.9, obese I 25.0–29.9, obese II 30 kg/m² or more. –, not applicable.
 
 **Table 2.** Operative data and complications up to six months.
 
@@ -27,14 +27,14 @@ THA, total hip arthroplasty; HA, bipolar hemiarthroplasty; BMI, body mass index.
 | Operative time: 45–60 / 61–75 / 76–90 / 91–105 min, n | 0 / 7 / 10 / 4 | 4 / 14 / 3 / 0 | |
 | Estimated blood loss, mean (maximum), mL | 396 (730) | 305 (550) | <0.001 |
 | Blood loss: 201–300 / 301–400 / over 400 mL, n | 1 / 16 / 4 | 13 / 7 / 1 | |
-| Dislocation, n (%) | 0 | 1 (5) | 1.00 |
+| Dislocation, n (%) | 0 (0) | 1 (5) | 1.00 |
 | Limb-length discrepancy, n (%) | 1 (5) | 4 (19) | 0.34 |
 | Deep surgical-site infection, n | 0 | 0 | – |
 | Stem loosening, n | 0 | 0 | – |
 | Acetabular erosion, n | – | 0 | – |
 | Re-operation, n | 0 | 0 | – |
 
-THA, total hip arthroplasty; HA, bipolar hemiarthroplasty. Operative time and blood loss were compared with the exact permutation Mann–Whitney U test on the banded data (blood loss in the original 100 mL bands); complications with Fisher's exact test. One further patient had wound discharge treated with antibiotics **[AQ9: group]**.
+THA, total hip arthroplasty; HA, bipolar hemiarthroplasty. Operative time and blood loss were compared with the exact permutation Mann–Whitney U test on the banded data (blood loss in the original 100 mL bands); complications with Fisher's exact test. One further patient had wound discharge treated with antibiotics **[AQ9: group]**. –, not applicable.
 
 **Table 3.** Harris Hip Score at each visit.
 

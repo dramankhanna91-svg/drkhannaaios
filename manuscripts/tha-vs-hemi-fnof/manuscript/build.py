@@ -72,7 +72,7 @@ main_text = "\n".join(t for f, t in body if f[:2] in ("02", "03", "04", "05", "0
 main_text = main_text.split("## Declarations")[0]
 strip = lambda s: re.sub(r"\*\*\[AQ[^\]]*\]\*\*|\[[\d,–]+\]|[#*|]", " ", s)
 abstract = next(t for f, t in body if f.startswith("01"))
-abstract = abstract.split("### Abstract")[-1].split("**Keywords")[0]
+abstract = abstract.split("## Abstract")[-1].split("**Keywords")[0]
 print(f"references cited: {len(order)}; uncited in refs.json: {uncited}")
 print(f"main text words: {len(strip(main_text).split())}; abstract words: {len(strip(abstract).split())}")
 print(f"open author queries in text: {sorted(set(re.findall(r'AQ\d+', full)), key=lambda s: int(s[2:]))}")
