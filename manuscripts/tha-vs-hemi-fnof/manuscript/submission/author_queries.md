@@ -1,0 +1,32 @@
+# Author queries
+
+Every **[AQ]** marker in the manuscript refers to an item below. The manuscript cannot be submitted until
+AQ1, AQ4 and AQ6 are resolved; the others are needed for a complete submission.
+
+| No. | Query | Why it matters | Where it appears |
+| --- | --- | --- | --- |
+| AQ1 | **Ethics approval date.** The thesis reports recruitment from September 2023. The protocol (No. 1214/24) is dated 26 July 2024, the committee met on 24 September 2024, and the approval letter (No. 18465/25) is dated 13 August 2025. On what date was the first patient enrolled, and on what date did the committee approve the study? | Both target journals require approval before the study starts. If any patients were operated on before approval, the editor must be told, and those patients may have to be described as retrospectively included or removed. Do not submit with the dates left vague. | Methods, Declarations |
+| AQ2 | **Study period.** The thesis gives "September 2023 to January 2026" in three places and "November 2023 to December 2025" in the Introduction. Which is correct? The draft uses the first. | Dates must be exact and consistent with AQ1. | Methods |
+| AQ3 | **Patients screened, excluded and lost to follow-up.** How many eligible patients were treated in the period? How many were excluded, and why? How many were lost before six months, in each group? Did any die? | STROBE requires numbers at each stage. "Lost to follow-up cases were excluded" will be criticised unless the number is given. | Methods, Results |
+| AQ4 | **How was the operation chosen for each patient?** By the surgeon on clinical grounds (activity, comorbidity, cognition, bone quality)? Patient preference or cost? Implant availability? Alternate allocation? | Decides whether the study is an observational cohort (as drafted) or an unregistered clinical trial (see AQ13). It is also the main source of bias and must be described. | Methods |
+| AQ5 | **Implants.** Manufacturer and model of the uncemented cup and stem ("BIORADS" in the thesis), head size and bearing, liner type, number of screws; make of the bipolar prosthesis; cement brand and technique. Were all 21 hemiarthroplasties cemented and bipolar? (The thesis says "almost all" in one place.) | Journals require implant details. If any hemiarthroplasty was uncemented or unipolar, the title and text must change. | Methods |
+| AQ6 | **Patient-level data (master chart).** Please supply the master chart. The draft reports group means without standard deviations and compares banded data. | Reviewers will expect mean (SD), mean difference with 95% CI, and age by group. With the chart the analysis can be redone in an hour. | Methods, Tables 2 and 3 |
+| AQ7 | **Age by group.** Mean (SD) age in each group. The thesis gives only the overall mean of 65.2 years. | Baseline table is incomplete without it. | Results, Table 1 |
+| AQ8 | **Harris Hip Score grades at six months.** Thesis Table 15 shows 4 hemiarthroplasty patients in the 81–85 band, but the text says only 1 had a good result. The thesis also gives two grading scales (80–89 and 81–90 for "good"). The draft follows Table 15 and the 81–90 scale: good in 20 of 21 THA and 4 of 21 HA. | The headline proportion changes from 19% to 5% if the text is right. | Results |
+| AQ9 | **Complication details.** When did the hemiarthroplasty dislocate, and how was it treated (closed or open reduction)? Which group was the patient with serous wound discharge on day 3 in, and what did the culture grow? How was limb length measured? | Needed for the Results. A dislocation treated by open reduction is a re-operation. | Results |
+| AQ10 | **Events not mentioned in the thesis.** Please confirm there was no death, deep-vein thrombosis, pulmonary embolism, peri-prosthetic fracture, nerve injury, intra-operative hypotension or cement reaction in either group. The thesis comparison table lists "major complications: THA 1, HA 3; minor: THA 1, HA 2" without definitions — what were these? | The draft cannot state zero events unless they were recorded as zero. | Results |
+| AQ11 | **Radiographs.** Original pre-operative, post-operative and six-month radiographs of one patient per group, at 300 dpi or more, with written consent for publication. | Images in the thesis PDF are too small to publish. Clinical photographs need separate consent. | Figure 3 |
+| AQ12 | **Guideline wording.** Check the two sentences that paraphrase the AAOS (2021) and NICE CG124 (2023) recommendations against the source documents. | The guideline websites could not be opened during drafting; wording comes from search extracts. | Introduction, Discussion |
+| AQ13 | **Trial registration.** Was the study registered with CTRI? If not, and if AQ4 confirms the surgeons chose the operation in routine care, state "observational study, not registered". | Unregistered interventional studies are commonly rejected without review. | Declarations |
+| AQ14 | **Funding and conflicts of interest.** Confirm no funding and no conflicts (including implant supply). | Mandatory declarations. | Declarations |
+| AQ15 | **Authors.** Final author list and order, degrees, designations, affiliations, ORCID iDs, corresponding author's address, e-mail and telephone, and each author's contribution. JCOT allows eight authors for a single-centre study; Cureus allows ten without a fee. | Title page. | Title page, Declarations |
+| AQ16 | **AI statement.** Confirm or amend the declaration on the use of an AI assistant. | JCOT requires a declaration of generative-AI use. | Declarations |
+
+## Other discrepancies in the thesis, resolved in the draft
+
+- Occupation: the text says "6 female" labourers; the table says 2. The draft does not report occupation.
+- Harris Hip Score at two weeks: the text says 16 hemiarthroplasty patients scored 76–80; Table 15 says 71–75. The draft follows the table, which agrees with the mean of 72.4.
+- Limb-length discrepancy: the text says 90% had none; 5 of 42 (12%) had lengthening, so 88% had none.
+- Comorbidity text ("13 patients hypertensive", "8 diabetic") describes the hemiarthroplasty group only; the draft uses the table.
+- The thesis literature table mislabels studies (for example "Blomfeldt" for Hedbeck 2011) and gives impossible recruitment dates; it was not used. All references were re-verified against PubMed.
+- Reference 17 (Garden 1961) is not indexed in PubMed; its DOI should be checked at proof stage.

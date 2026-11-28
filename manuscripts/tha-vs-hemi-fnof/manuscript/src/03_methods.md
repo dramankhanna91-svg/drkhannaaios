@@ -12,7 +12,7 @@ The procedure was not randomised. It was chosen by the treating surgical team **
 
 ### Pre-operative assessment
 
-Fractures were classified on an anteroposterior pelvic radiograph according to Garden [@garden]. Bone quality was graded with the Singh index [@singh] and the Dorr classification [@dorr], and all operations were templated. Pre-injury walking ability and activity level were recorded from the history. Cognition was assessed with the Short Portable Mental Status Questionnaire [@pfeiffer], socio-economic class with the modified Kuppuswamy scale, and body mass index (BMI) with the cut-off values recommended for Asian populations [@whobmi].
+Fractures were classified on an anteroposterior pelvic radiograph according to Garden [@garden]. Bone quality was assessed on the same radiograph with the Singh index and the Dorr classification, and all operations were templated. Pre-injury walking ability and activity level were recorded from the history. Cognition was assessed with the Short Portable Mental Status Questionnaire [@pfeiffer], socio-economic class with the modified Kuppuswamy scale, and body mass index (BMI) with the cut-off values recommended for Asian populations [@whobmi].
 
 ### Surgical technique
 

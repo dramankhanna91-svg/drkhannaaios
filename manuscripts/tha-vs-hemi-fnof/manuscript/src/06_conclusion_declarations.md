@@ -1,0 +1,21 @@
+## Conclusion
+
+In patients aged 55 to 70 years with an intracapsular femoral neck fracture, uncemented THA was followed by a Harris Hip Score 4.5 points higher at six months than cemented bipolar HA, with 14 minutes more operating time and about 90 mL more blood loss. The difference in function was below accepted thresholds of clinical importance, and the THA group was fitter at baseline. The choice between the two procedures in this age group should remain individual until randomised evidence with longer follow-up is available.
+
+## Declarations
+
+**Ethics approval and consent.** The study was approved by the institutional ethics committee of Government Medical College, Surat (Research Review Committee-1; protocol No. 1214/24; approval No. GMCS/STU/RRC-1/Approval/18465/25) **[AQ1: give the date of approval and confirm that it preceded enrolment]**. Written informed consent was obtained from all participants. **[AQ13: state the CTRI registration number, or state that the study was observational and not registered.]**
+
+**Funding.** This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors **[AQ14: confirm]**.
+
+**Conflict of interest.** The authors declare no conflict of interest **[AQ14: confirm]**.
+
+**Data availability.** The de-identified data that support the findings are available from the corresponding author on reasonable request.
+
+**Author contributions.** **[AQ15: list each author's contribution (conception, surgery, data collection, analysis, drafting, critical revision) and confirm that all authors approved the final version.]**
+
+**Previous presentation.** This article is based on the dissertation submitted by the first author to Veer Narmad South Gujarat University, Surat, for the degree of MS (Orthopaedics), 2026.
+
+**Use of artificial intelligence.** An artificial-intelligence assistant (Claude, Anthropic) was used to re-analyse the tabulated study data, search and verify the literature, and draft the manuscript. The authors reviewed and edited all content and take full responsibility for it **[AQ16: confirm or amend to describe the actual use]**.
+
+**Acknowledgements.** **[AQ15: optional.]**
