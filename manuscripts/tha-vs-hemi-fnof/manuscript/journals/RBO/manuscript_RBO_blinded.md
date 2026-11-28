@@ -42,11 +42,11 @@ The operating surgeon chose the procedure on clinical grounds in the course of r
 
 ### Pre-operative assessment
 
-Fractures were classified on an anteroposterior pelvic radiograph according to Garden [17]. Pre-injury walking ability and activity level were recorded from the history **[AQ21: definitions]**, cognition was assessed with the Short Portable Mental Status Questionnaire [18] and socio-economic class with the modified Kuppuswamy scale.
+Fractures were classified on an anteroposterior pelvic radiograph according to Garden [17]. Pre-injury walking ability and activity level were recorded from the history **[AQ21: definitions]**. Cognition was assessed with the Short Portable Mental Status Questionnaire [18] and socio-economic class with the modified Kuppuswamy scale.
 
 ### Surgical technique and post-operative care
 
-All operations used the lateral decubitus position and a posterior approach, under spinal anaesthesia in 40 patients and general anaesthesia in two, both in the HA group. In the THA group an uncemented hemispherical porous-coated shell augmented with screws, a polyethylene liner and an uncemented hydroxyapatite-coated femoral stem were implanted **[AQ5: manufacturer, head size and bearing]**. In the HA group a cemented prosthesis was implanted, bipolar in 20 patients and unipolar in one **[AQ5: confirm all 21 were cemented; stem, head and cementing technique; use of tranexamic acid]**. Cefoperazone–sulbactam 1 g was given before incision, followed by intravenous ceftriaxone–sulbactam and amikacin for five to seven days and oral amoxicillin–clavulanate and linezolid until suture removal at two weeks. Enoxaparin 60 mg was given daily until discharge at about day five **[AQ25: confirm agents and doses, and that the regimen was the same in both groups]**. Weight bearing with a walker began on the first post-operative day or was deferred for three weeks, according to the intra-operative stability of the implant **[AQ19: numbers by group]**.
+All operations used the lateral decubitus position and a posterior approach, under spinal anaesthesia in 40 patients and general anaesthesia in two, both HA. In the THA group an uncemented hemispherical porous-coated shell augmented with screws, a polyethylene liner and an uncemented hydroxyapatite-coated femoral stem were implanted **[AQ5: manufacturer, head size and bearing]**. In the HA group a cemented prosthesis was implanted, bipolar in 20 patients and unipolar in one **[AQ5: confirm all 21 were cemented; stem, head and cementing technique; use of tranexamic acid]**. Cefoperazone–sulbactam 1 g was given before incision, followed by intravenous ceftriaxone–sulbactam for five to seven days, and amikacin for up to five days, and oral amoxicillin–clavulanate and linezolid until suture removal at two weeks. Enoxaparin 60 mg was given daily from the first post-operative day until discharge at about day five **[AQ25: confirm agents and doses, and that the regimen was the same in both groups]**. Weight bearing with a walker began on the first post-operative day or was deferred for three weeks, according to the intra-operative stability of the implant **[AQ19: numbers by group]**.
 
 ### Outcome measures
 
@@ -86,7 +86,7 @@ The Harris Hip Score was higher after uncemented THA than after cemented HA at e
 
 ### Comparison with other studies
 
-The difference resembles that in older randomised trials: a 2012 meta-analysis reported weighted mean scores of 81 after THA and 77 after HA [21], whereas a later meta-analysis of 25 trials found no difference within six months [22]. Two small Indian randomised studies found no significant difference at two years [13] or, with the same implants as ours, at six and twelve months [15]. The extra operating time and blood loss are typical (pooled 20 minutes and 69 mL [22]); cementing adds about eight minutes to a hemiarthroplasty [23], so with equal fixation the time difference would probably have been larger.
+The difference resembles that in older randomised trials: a 2012 meta-analysis reported weighted mean scores of 81 after THA and 77 after HA [21], whereas a later meta-analysis of 25 trials found no difference within six months [22]. Two small Indian randomised studies found no significant difference at two years [13] or, with the same combination as ours, at six and twelve months [15] after a three-month difference. The extra operating time and blood loss are typical (pooled 20 minutes and 69 mL [22]); cementing adds about eight minutes to a hemiarthroplasty [23], so with equal fixation the time difference would probably have been larger.
 
 ### Clinical importance
 
@@ -96,13 +96,13 @@ The proportion of good results differed far more than the mean scores, 95% again
 
 ### Alternative explanations
 
-Selection, fixation and assessment could explain the difference without any effect of the implant. The surgeon chose the procedure, and the THA group was fitter and more active before the fracture. The difference was already 3.6 points at two weeks, and both groups then gained a similar amount, 5.9 and 5.6 points. A constant difference from the first visit suggests a difference between the patients, but cannot exclude an immediate effect of the implant **[AQ24]**. Adjustment reduced the difference from 3.9 to 3.2 points, so measured differences between the patients may explain part of it. The same selection is seen in a national hip fracture database [25].
+Selection, fixation and assessment could explain the difference without any effect of the implant. The surgeon chose the procedure, and the THA group was fitter and more active before the fracture. The difference was already 3.6 points at two weeks, and both groups then gained a similar amount, 5.9 and 5.6 points. A constant difference from the first visit suggests a difference between the patients, but cannot exclude an immediate effect of the implant **[AQ24]**. Adjustment reduced the difference from 3.9 to 3.2 points, so measured differences between the patients may explain part of it. A national hip fracture database shows the same selection [25].
 
 All THA stems were uncemented and the HA stems were cemented, so implant type and fixation cannot be separated. In hemiarthroplasty trials, cemented stems scored 4.6 points higher at six months than uncemented stems [23]. If the same holds for THA stems, fixation would have favoured our HA group. This is uncertain: in a randomised trial of THA for fracture, function was similar with either stem, but the trial was stopped early because hip complications were more frequent with uncemented stems, nine against one [26]. The AAOS and NICE guidelines favour cemented stems [9,10]. We recorded no such complications after THA, but 21 patients cannot exclude them.
 
 ### Safety and the longer term
 
-The study is too small and too short to inform safety. No THA dislocated, but the exact two-sided 95% confidence interval for zero events in 21 patients extends to 16%. Dislocation was about twice as frequent after THA in a Cochrane review [8], although another meta-analysis found no significant difference [7], and the posterior approach, which we used throughout, carried a higher risk than the anterolateral approach in a cohort study [27]. The advantage of THA in avoiding acetabular erosion and conversion appeared only in trials with more than five years of follow-up [28].
+The study is too small and too short to inform safety. No THA dislocated, but the exact two-sided 95% confidence interval for zero events in 21 patients extends to 16%. Dislocation was about twice as frequent after THA in a Cochrane review [8], although another meta-analysis found no significant difference [7]. The posterior approach, which we used throughout, carried a higher risk than the anterolateral approach in a cohort study [27]. In a meta-analysis of randomised trials, revision favoured THA only in trials with more than five years of follow-up [28].
 
 ### Strengths and limitations
 
@@ -132,7 +132,7 @@ In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was
 
 ## Declaration of Generative AI Use
 
-An artificial-intelligence assistant (Claude, Anthropic) was used to analyse the study data, search and verify the literature, and draft the manuscript. The authors reviewed and edited all content and take full responsibility for it **[AQ16: confirm or amend to describe the actual use]**.
+An artificial-intelligence assistant (Claude; Anthropic, San Francisco, CA, USA; version **[AQ16: state the model version]**; used in November 2026) was used to write and run the statistical analysis code, to search and verify the literature, and to draft the manuscript. The analysis was run on a copy of the data from which patient names had been removed **[AQ27: see author queries before signing this declaration]**. The authors reviewed and edited all content and take full responsibility for it.
 
 ## References
 

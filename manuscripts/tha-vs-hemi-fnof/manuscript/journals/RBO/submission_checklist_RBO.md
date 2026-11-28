@@ -4,7 +4,7 @@ Source: literature/A7_guidelines_RBO.md (journal instructions PDF, opened; SciEL
 
 | RBO requirement | Met by this package | What the author must do |
 | --- | --- | --- |
-| Article type Original Article; main text up to 2,500 words | Yes | Main text 2,493 words by the stated count. The journal does not say whether abstract, references or legends count (Not verified); the count excludes them. |
+| Article type Original Article; main text up to 2,500 words | Yes | Main text 2,498 words by the stated count. The journal does not say whether abstract, references or legends count (Not verified); the count excludes them. |
 | Structured abstract up to 250 words (Objective, Methods, Results, Conclusion) with level of evidence | Yes | Abstract is 245 words including the level-of-evidence line. English heading wording is not given by the journal; "Conclusion" used. |
 | Keywords: up to 6, alphabetical, semicolon-separated, DeCS or MeSH | Yes | Six MeSH terms, in alphabetical order (the requested order was re-sorted to meet the alphabetical rule). Check each term against MeSH. |
 | Up to 16 illustrations (figures, tables, graphs) and up to 30 references | Yes | 3 tables, 2 figures, 28 references. |
@@ -21,7 +21,7 @@ Source: literature/A7_guidelines_RBO.md (journal instructions PDF, opened; SciEL
 | Funding on the title page only; role of funder | Yes | Title page says "None" (AQ14). Confirm. |
 | Conflict statement in the manuscript | Yes | "Conflict of interest: none declared" kept with AQ14. Confirm. |
 | Author contributions for each author | Author action needed | Complete the placeholder (AQ15), CRediT-style roles are suggested by the journal. |
-| Declaration of Generative AI Use, in English, before References | Yes | Section added. Confirm that the statement describes the real use (AQ16); the journal says AI cannot be an author and requires the declaration even when no AI was used. |
+| Declaration of Generative AI Use, in English, before References | Author action needed | Section added. Complete the model version (AQ16) and read AQ27 in the author queries before signing the declaration; confirm that the statement describes the real use. The journal says AI cannot be an author and requires the declaration even when no AI was used. |
 | Tables after references with titles and legends; figures not in the body; double-spaced, 12 pt, 2.5 cm margins | Author action needed | Tables and legends follow the references. Apply double spacing, 12 pt font and 2.5 cm margins to the .docx before upload. |
 | Figures: separate files, 300 dpi or more, TIFF, CMYK (not RGB), about 3.5 in or 7 in wide | Author action needed | Our TIFFs are 600 dpi RGB. Convert both figures to CMYK and resize to 3.5 or 7 inches wide before upload, then check that colours and the truncated axis still read correctly. |
 | No fees (no APC, submission, page or colour charges) | Yes | No payment is needed. |
@@ -31,3 +31,6 @@ Source: literature/A7_guidelines_RBO.md (journal instructions PDF, opened; SciEL
 | Review process, timeline | Not verified | Double-anonymised, at least two reviewers; timeline not stated. |
 | Submit digitally at https://www.editorialmanager.com/rbo/default.aspx | Author action needed | Create an Editorial Manager account and upload: blinded manuscript, title page, cover letter, ICMJE forms, ethics letter, figures. |
 | Open author queries that block submission | Author action needed | AQ1: dates of the first and last operation (the dissertation dates begin before ethics approval). AQ3: number operated on in the period, and number lost or dead before six months in each group. Also resolve AQ4, AQ5, AQ9, AQ10, AQ13 to AQ17, AQ19 to AQ25 as far as the text allows. |
+| Remove bracketed author-query notes | Author action needed | Remove every bracketed AQ note (bold text in square brackets) from the manuscript before upload. Several contain study dates and the dissertation. |
+| Reporting guideline checklist (STROBE) | Author action needed | Complete the draft STROBE checklist (submission/STROBE_checklist_draft.docx) with page numbers from the final manuscript and attach it. |
+| Ethics approval letter and ICMJE forms | Author action needed | Attach the ethics approval letter and one signed ICMJE conflict-of-interest form per author. |
