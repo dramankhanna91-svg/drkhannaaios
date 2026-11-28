@@ -1,11 +1,11 @@
 # Confirm these on https://link.springer.com/journal/43465/submission-guidelines before submitting
 
-Status: the journal's submission-guidelines page could not be read (it returns only a JavaScript browser challenge). No IJO rule is therefore verified. The package has been prepared conservatively; every row below is to be confirmed by the authors, who should write what the page says in the last column.
+Status: the journal's submission-guidelines page could not be read (it returns only a JavaScript browser challenge). No IJO rule is therefore verified, and nothing below about the journal's size, word limits or acceptance rate is verified. The package has been prepared conservatively; every row below is to be confirmed by the authors, who should write what the page says in the last column.
 
 | # | Item | What the package assumes (not verified) | What the page says |
 |---|---|---|---|
 | 1 | Article type for a prospective comparative study | "Original article" | |
-| 2 | Main-text word limit | Main text about 3,045 words | |
+| 2 | Main-text word limit | Main text about 2,998 words | |
 | 3 | Abstract word limit and headings | 245 words; Background / Methods / Results / Conclusions | |
 | 4 | Number of keywords | 6 | |
 | 5 | Limits on references, tables, figures and authors | 28 references; 3 tables; 2 figures; 2 named authors (list to be completed, AQ15) | |
@@ -19,10 +19,11 @@ Status: the journal's submission-guidelines page could not be read (it returns o
 | 13 | Publication cost: subscription route, and open-access charge | Unknown | |
 | 14 | Policy on dissertation-derived manuscripts | Disclosed on title page and in cover letter | |
 | 15 | AI-use declaration | Declared under Statements and Declarations (AQ16) | |
+| 16 | STROBE checklist | The checklist in manuscript/submission/ is a draft and must be completed before it is attached | |
 
 ## Note from the journal scout
 
-Recent hip papers in this journal are larger, with 78 to 402 patients in the records seen (for example a prospective cohort of 402 patients with hemiarthroplasty and total hip arthroplasty, and a prospective study of 90). A 42-patient, six-month study is therefore a long shot at this journal. The scout classed it as a "reach" target.
+Not verified (the journal page could not be read): the scout reports that recent hip papers in this journal are larger, with 78 to 402 patients in the records seen (for example a prospective cohort of 402 patients with hemiarthroplasty and total hip arthroplasty, and a prospective study of 90). On that unverified basis, a 42-patient, six-month study may be a long shot at this journal; the scout classed it as a "reach" target (not verified).
 
 ## Open author queries that block submission
 

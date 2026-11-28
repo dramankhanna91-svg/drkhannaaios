@@ -12,8 +12,6 @@
 
 **Conclusion:** Uncemented THA was followed by a slightly higher early HHS than cemented HA, with longer surgery and more bleeding. The difference was smaller than the 10-point threshold used in a trial in this age group. The THA group was fitter at baseline and fixation differed, so the difference cannot confidently be attributed to the type of arthroplasty.
 
-**Level of evidence:** II (prospective comparative study).
-
 **Keywords:** femoral neck fractures; arthroplasty, replacement, hip; hemiarthroplasty; recovery of function; treatment outcome
 
 ## Introduction
@@ -68,7 +66,7 @@ Allocation and outcome assessment were not blinded. The HHS and the Katz index w
 
 Continuous variables are presented as mean (standard deviation [SD]) and were compared with Welch's t test. Differences in means are given with 95% confidence intervals (CI). Blood loss was skewed, so it is also given as median (interquartile range) and was compared with the Mann–Whitney U test. Categorical variables were compared with Fisher's exact test, or the Fisher–Freeman–Halton exact test for more than two categories. Differences in proportions are given with Newcombe 95% CI. Baseline balance was also summarised with standardised differences; values above 0.2 were taken to indicate imbalance.
 
-The dissertation did not name a primary outcome **[AQ17]**; we took the six-month HHS as the main comparison. All other comparisons are exploratory and unadjusted for multiplicity. Two sensitivity analyses are reported. First, the six-month difference was adjusted for comorbidity, pre-injury activity, age and sex by linear regression with heteroscedasticity-consistent (HC3) standard errors. Second, each patient's gain in HHS from two weeks to six months was compared between the groups. Analyses were performed with Python 3.11, SciPy 1.17 and statsmodels 0.15.
+The dissertation did not name a primary outcome **[AQ17]**; we took the six-month HHS as the main comparison. All other comparisons are exploratory and unadjusted for multiplicity. Two sensitivity analyses are reported. First, the six-month difference was adjusted for comorbidity, pre-injury activity, age and sex by linear regression with heteroscedasticity-consistent (HC3) standard errors. Second, each patient's gain in HHS from two weeks to six months was compared between the groups. Analyses were performed with Python 3.11, SciPy 1.17 and statsmodels 0.15. An artificial-intelligence assistant (Claude; Anthropic, San Francisco, CA, USA; version **[AQ16]**) was used to write the analysis code and to draft the text; the authors verified all output (see Acknowledgements).
 
 ## Results
 
@@ -150,7 +148,7 @@ In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was
 
 **Author contributions.** **[AQ15: list each author's contribution (conception, surgery, data collection, analysis, drafting, critical revision) and confirm that all authors approved the final version.]**
 
-**Acknowledgements.** An artificial-intelligence assistant (Claude, Anthropic; version **[AQ16: state the version]**) was used to analyse the study data, search and verify the literature, and draft the manuscript. The authors reviewed and edited all content and take full responsibility for it. **[AQ15: other acknowledgements, optional.]**
+**Acknowledgements.** An artificial-intelligence assistant (Claude; Anthropic, San Francisco, CA, USA; version **[AQ16: state the model version]**; used in November 2026) was used to write and run the statistical analysis code, to search and verify the literature, and to draft the manuscript. The analysis was run on a copy of the data from which patient names had been removed **[AQ27: see author queries]**. The authors reviewed and edited all content and take full responsibility for it. **[AQ15: other acknowledgements, optional.]**
 
 ## References
 

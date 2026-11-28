@@ -152,7 +152,7 @@ In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was
 
 **Previous presentation.** This article is based on the dissertation submitted by the first author to Veer Narmad South Gujarat University, Surat, for the degree of MS (Orthopaedics), 2026.
 
-**Use of artificial intelligence.** An artificial-intelligence assistant (Claude, Anthropic) was used to analyse the study data, search and verify the literature, and draft the manuscript. The authors reviewed and edited all content and take full responsibility for it **[AQ16: confirm or amend to describe the actual use]**.
+**Use of artificial intelligence.** An artificial-intelligence assistant (Claude; Anthropic, San Francisco, CA, USA; version **[AQ16: state the model version]**; used in November 2026) was used to write and run the statistical analysis code, to search and verify the literature, and to draft the manuscript. The analysis was run on a copy of the data from which patient names had been removed **[AQ27: see author queries]**. The authors reviewed and edited all content and take full responsibility for it.
 
 **Acknowledgements.** **[AQ15: optional.]**
 
