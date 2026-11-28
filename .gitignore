@@ -1,0 +1,10 @@
+# Python / PaperOrchestra runtime
+.venv/
+__pycache__/
+*.pyc
+.env
+paper_output*/
+*.log
+# Source dissertations and patient material never go into the repository
+*.thesis.pdf
+manuscripts/**/private/
