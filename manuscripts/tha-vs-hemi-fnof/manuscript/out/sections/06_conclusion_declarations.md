@@ -4,15 +4,15 @@ In patients aged 55 to 70 years with a femoral neck fracture, uncemented THA was
 
 ## Declarations
 
-**Ethics approval and consent.** The study was approved by the institutional ethics committee of Government Medical College, Surat (Research Review Committee-1; protocol No. 1214/24; approval No. GMCS/STU/RRC-1/Approval/18465/25) at its meeting on 24 September 2024 **[AQ1: confirm that the first patient was enrolled after this date]**. Written informed consent was obtained from all participants. The operation was chosen in routine care, so the study was observational and was not registered as a trial **[AQ13: confirm]**.
+**Ethics approval and consent.** The study was approved by the institutional ethics committee of Government Medical College, Surat (Research Review Committee-1; protocol No. 1214/24; approval No. GMCS/STU/RRC-1/Approval/18465/25) at its meeting on 24 September 2024. Patients operated on before that date were included retrospectively **[AQ1]**. Written informed consent was obtained from all participants **[AQ1]**. The operation was chosen in routine care, so the study was observational and was not registered as a trial **[AQ13: confirm]**.
 
-**Funding.** This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors **[AQ14: confirm]**.
+**Funding.** This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.
 
-**Conflict of interest.** The authors declare no conflict of interest **[AQ14: confirm]**.
+**Conflict of interest.** The authors declare no conflict of interest.
 
 **Data availability.** The de-identified data that support the findings are available from the corresponding author on reasonable request.
 
-**Author contributions.** **[AQ15: list each author's contribution (conception, surgery, data collection, analysis, drafting, critical revision) and confirm that all authors approved the final version.]**
+**Author contributions.** **[AQ15: for example, HAD collected the data and recorded the outcome scores; JP performed the operations and supervised the study; AP — state the contribution. Confirm that all authors approved the final version.]**
 
 **Previous presentation.** This article is based on the dissertation submitted by the first author to Veer Narmad South Gujarat University, Surat, for the degree of MS (Orthopaedics), 2026.
 

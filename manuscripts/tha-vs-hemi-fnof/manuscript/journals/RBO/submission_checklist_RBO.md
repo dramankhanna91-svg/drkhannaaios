@@ -4,7 +4,7 @@ Source: literature/A7_guidelines_RBO.md (journal instructions PDF, opened; SciEL
 
 | RBO requirement | Met by this package | What the author must do |
 | --- | --- | --- |
-| Article type Original Article; main text up to 2,497 words | Yes | Main text 2,500 words by the stated count. The journal does not say whether abstract, references or legends count (Not verified); the count excludes them. |
+| Article type Original Article; main text up to 2,500 words | Yes | Main text 2,497 words by the stated count. The journal does not say whether abstract, references or legends count (Not verified); the count excludes them. |
 | Structured abstract up to 250 words (Objective, Methods, Results, Conclusion) with level of evidence | Yes | Abstract is 245 words including the level-of-evidence line. English heading wording is not given by the journal; "Conclusion" used. |
 | Keywords: up to 6, alphabetical, semicolon-separated, DeCS or MeSH | Yes | Six MeSH terms, in alphabetical order (the requested order was re-sorted to meet the alphabetical rule). Check each term against MeSH. |
 | Up to 16 illustrations (figures, tables, graphs) and up to 30 references | Yes | 3 tables, 2 figures, 28 references. |
