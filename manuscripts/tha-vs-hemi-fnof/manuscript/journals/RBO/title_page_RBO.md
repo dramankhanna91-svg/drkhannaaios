@@ -34,4 +34,4 @@
 
 **Level of evidence:** III
 
-**Word counts:** abstract 245 words (including the level-of-evidence line); main text 2,489 words (Introduction to Conclusion, excluding headings, citations and bracketed author queries). **Tables:** 3. **Figures:** 2. **References:** 28.
+**Word counts:** abstract 245 words (including the level-of-evidence line); main text 2,497 words (Introduction to Conclusion, excluding headings, citations and bracketed author queries). **Tables:** 3. **Figures:** 2. **References:** 28.

@@ -102,13 +102,13 @@ All THA stems were uncemented and the HA stems were cemented, so implant type an
 
 ### Safety and the longer term
 
-The study is too small and too short to inform safety. No THA dislocated, but the exact two-sided 95% confidence interval for zero events in 21 patients extends to 16%. The posterior approach, which we used throughout, carried a higher risk than the anterolateral approach in a cohort study [27]. In a meta-analysis of randomised trials, revision favoured THA only in trials with more than five years of follow-up [28].
+The study is too small and too short to inform safety. No THA dislocated, but the exact two-sided 95% confidence interval for zero events in 21 patients extends to 16%. Pooled trials show about twice as many dislocations after THA [8]. The posterior approach, which we used throughout, carried a higher risk than the anterolateral approach in a cohort study [27]. In a meta-analysis of randomised trials, revision favoured THA only in trials with more than five years of follow-up [28].
 
 ### Strengths and limitations
 
 One surgeon performed every operation, no patient was lost to follow-up, and the study was confined to an age band common in Indian practice. Part of the cohort was included retrospectively **[AQ1]**; inclusion may therefore have favoured patients with complete records. Allocation was not randomised and the groups differed at baseline; adjustment for four variables in 42 patients cannot remove confounding. The number of patients assessed is known only approximately **[AQ3]**. Fixation differed between the groups, and one HA was unipolar.
 
-The Harris Hip Score is clinician-rated and was recorded unblinded. Early scores were higher, and the gain to six months smaller, than in comparable Indian studies [14,15]; we cannot exclude generous scoring at the early visits **[AQ22]**. No patient-reported measure or pre-injury score was collected, and radiographic measurements were not analysed. Blood loss was an unblinded estimate, and transfusion, length of stay and cost were not recorded. Antibiotics were given for about two weeks and enoxaparin only until discharge; both differ from current guidance. The results apply to patients fit for arthroplasty who attend follow-up at one public teaching hospital.
+The Harris Hip Score is clinician-rated and was recorded unblinded. Early scores were higher, and the gain to six months smaller, than in comparable Indian studies [14,15]; we cannot exclude generous scoring at the early visits **[AQ22]**. No patient-reported measure or pre-injury score was collected, and radiographic measurements were not analysed. Blood loss was an unblinded estimate, and transfusion, length of stay and cost were not recorded. Antibiotics were given for about two weeks and enoxaparin only until discharge; both differ from current guidance. The results apply to patients fit for arthroplasty at one public teaching hospital.
 
 ### Implications
 
