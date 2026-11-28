@@ -1,70 +1,66 @@
-# Indian Journal of Orthopaedics (IJO): submission requirements for an original research article
+# Indian Journal of Orthopaedics (IJO, Springer journal 43465): requirements for an original research article
 
-Status: PARTIAL. The publisher's instructions page could not be opened. Most requirement items are UNVERIFIED.
-Date of search: 2026-11-28.
+Status: NOT VERIFIED from the publisher's instructions. The submission guidelines page could not be read on 2026-11-28. Every requirement item below is UNVERIFIED unless a row says otherwise.
+Previous version of this file is kept at /tmp/claude-0/-home-user-drkhannaaios/88bc5490-99db-50d9-b5f4-b4142545657c/scratchpad/ijo/A5_guidelines_IJO.prev.md
 
-## Access log
+## Access log (this attempt, 2026-11-28)
 
-| Host | Result |
+| URL | Result |
 |---|---|
-| link.springer.com/journal/43465/submission-guidelines | BLOCKED: DNS failure (getaddrinfo ENOTFOUND). Needs to be allowed in session network settings. |
-| www.springer.com/43465 | BLOCKED: DNS failure. |
-| www.aiimsraipur.edu.in (instruction PDF, title "Instruction Journal Orthopaedics") | BLOCKED: DNS failure. Also unclear whether it is for IJO at all. |
-| pmc.ncbi.nlm.nih.gov (Dhammi & Haq editorial PMC6055467; PMC5688855) | BLOCKED: DNS failure. Found only as search snippets. |
-| editorialmanager / IOA site | Not attempted. Search did not surface them. |
-| PubMed (MCP tool) | OPENED. Used for item 11 and for article metadata. |
+| https://link.springer.com/journal/43465/submission-guidelines | HTTP 200 but only a JavaScript "Client Challenge" shell (about 3 KB, no article text). Repeated with a cookie jar: same shell. |
+| https://link.springer.com/journal/43465 | Same JavaScript shell. |
+| https://link.springer.com/journal/43465/aims-and-scope | Same JavaScript shell. |
+| https://www.springer.com/journal/43465 | Same JavaScript shell. |
+| Headless Chrome (google-chrome --dump-dom) on the submission-guidelines URL | Failed: net::ERR_TUNNEL_CONNECTION_FAILED through the agent proxy. Not pursued further; TLS verification was not disabled. |
 
-Attribution: PubMed records below are "According to PubMed" data. DOIs are linked.
+The earlier attempt recorded DNS failures for these hosts. This attempt reached the hosts, but the page needs JavaScript that curl cannot run.
 
 ## Requirements table
 
-| Item | Requirement, quoted | Source URL | Verified by |
+| Item | Requirement, quoted | URL | Status |
 |---|---|---|---|
-| 1. Article types | UNVERIFIED. Publisher page not opened. | https://link.springer.com/journal/43465/submission-guidelines (blocked) | UNVERIFIED |
-| 1. Main text word limit (original article) | UNVERIFIED. A search returned nothing. | (blocked) | UNVERIFIED |
-| 1. Abstract word limit and structured headings | UNVERIFIED on the journal's own page. A 2018 IJO editorial (Dhammi & Haq, PMC6055467) reportedly says the journal expects a structured abstract for original articles and gives no word count. | https://pmc.ncbi.nlm.nih.gov/articles/PMC6055467 (blocked) | SNIPPET (search result text only) |
-| 1. Keywords count | UNVERIFIED | (blocked) | UNVERIFIED |
-| 1. Limits on tables, figures, references, authors | UNVERIFIED. A 2017 IJO editorial (PMC5688855) reportedly says IJO screens submissions against instructions on "structure, content, and number of authors". No number given. | https://pmc.ncbi.nlm.nih.gov/articles/PMC5688855/ (blocked) | SNIPPET (search result text only) |
-| 2. Reference style | UNVERIFIED | (blocked) | UNVERIFIED |
-| 2. Authors before et al. / DOI needed | UNVERIFIED | (blocked) | UNVERIFIED |
-| 3. Blinding / double-blind review | UNVERIFIED | (blocked) | UNVERIFIED |
-| 3. Title page contents | UNVERIFIED | (blocked) | UNVERIFIED |
-| 4. Ethics approval (timing, number, date) | UNVERIFIED | (blocked) | UNVERIFIED |
-| 4. Informed consent, funding, COI, data availability, author contributions, AI-use declaration, level of evidence | UNVERIFIED | (blocked) | UNVERIFIED |
-| 5. CTRI trial registration policy for non-randomised studies | UNVERIFIED | (blocked) | UNVERIFIED |
-| 6. STROBE / CONSORT checklist required on upload | UNVERIFIED | (blocked) | UNVERIFIED |
-| 7. Figure and table formats, resolution, separate files | UNVERIFIED | (blocked) | UNVERIFIED |
-| 8. Submission fee | UNVERIFIED. Springer's listing was not reached. | (blocked) | UNVERIFIED |
-| 8. APC, subscription route and open access (amount, currency), waiver | UNVERIFIED. No APC figure for this journal was found. The results cited belonged to a different title (Journal of Orthopaedic Case Reports, IOA-linked, not Springer). Those figures are not IJO's and are not reported. | (blocked) | UNVERIFIED |
-| 9. Indexing (PubMed/PMC, Scopus, WoS/SCIE) | UNVERIFIED from the journal's own statement. PubMed indexing is shown by the metadata records in item 11. | https://pubmed.ncbi.nlm.nih.gov (PubMed MCP) | PubMed metadata opened (indexing only; not a journal claim) |
-| 9. Impact factor | UNVERIFIED | (blocked) | UNVERIFIED |
-| 9. Time to first decision | UNVERIFIED | (blocked) | UNVERIFIED |
-| 10. Thesis-derived manuscripts policy | UNVERIFIED | (blocked) | UNVERIFIED |
-| 10. Similarity / plagiarism threshold | UNVERIFIED. IJO is said to run plagiarism checks (PMC5688855 snippet). No threshold stated. | (blocked) | SNIPPET only |
+| 1. Article types (original research) | UNVERIFIED | https://link.springer.com/journal/43465/submission-guidelines | UNVERIFIED (JS shell) |
+| 1. Main-text word limit | UNVERIFIED | same | UNVERIFIED |
+| 1. Abstract word limit and exact headings | UNVERIFIED on the journal page. A 2018 IJO editorial (Dhammi & Haq, PMC6055467) reportedly says a structured abstract is expected, with no word count. | https://pmc.ncbi.nlm.nih.gov/articles/PMC6055467 (not opened; search snippet only) | UNVERIFIED; SNIPPET for "structured" only |
+| 1. Keywords | UNVERIFIED | same as above | UNVERIFIED |
+| 1. Limits on tables, figures, references, authors | UNVERIFIED. A 2017 IJO editorial (PMC5688855) reportedly says IJO screens against instructions on "structure, content, and number of authors"; no numbers given. | https://pmc.ncbi.nlm.nih.gov/articles/PMC5688855/ (not opened; snippet only) | UNVERIFIED |
+| 2. Reference style (numbered, brackets, et al. rule, DOI) | UNVERIFIED | submission-guidelines URL | UNVERIFIED |
+| 3. Blinding / double-blind review | UNVERIFIED | submission-guidelines URL | UNVERIFIED |
+| 3. Title page contents | UNVERIFIED | submission-guidelines URL | UNVERIFIED |
+| 4. Ethics approval wording (number, date, timing) | UNVERIFIED | submission-guidelines URL | UNVERIFIED |
+| 4. Informed consent, funding, COI, data availability, author contributions, AI/LLM-use statement | UNVERIFIED | submission-guidelines URL | UNVERIFIED |
+| 5. Trial registration (CTRI); whether it covers non-randomised or observational studies | UNVERIFIED | submission-guidelines URL | UNVERIFIED |
+| 6. STROBE / CONSORT requirement; level of evidence | UNVERIFIED | submission-guidelines URL | UNVERIFIED |
+| 7. Figure and table file formats and resolution | UNVERIFIED | submission-guidelines URL | UNVERIFIED |
+| 8. Submission fee | UNVERIFIED | submission-guidelines URL | UNVERIFIED |
+| 8. Open-access APC (amount, currency, waiver) | UNVERIFIED. The earlier search figures belonged to a different journal (Journal of Orthopaedic Case Reports) and are not used. | journal home URL | UNVERIFIED |
+| 9. Indexing (PubMed/PMC, Scopus, SCIE), impact factor, median days to first decision, acceptance rate | UNVERIFIED from the journal's own page. PubMed indexing is shown by the records in item 11. | https://link.springer.com/journal/43465 (JS shell) | UNVERIFIED |
+| 10. Thesis-derived manuscripts, preprints, text-overlap policy | UNVERIFIED. IJO is said to run plagiarism checks (PMC5688855 snippet); no threshold stated. | submission-guidelines URL | UNVERIFIED |
+| 11. Indian government medical college notes (society membership, mandatory forms, copyright form) | UNVERIFIED | submission-guidelines URL | UNVERIFIED |
 
-### Facts verified from snippets (not from the journal's instructions page)
+## Facts from the aims-and-scope page (earlier snippet only, not re-read)
 
-| Fact | Quoted or paraphrased | Source URL | Verified by |
+| Fact | Quoted | URL | Status |
 |---|---|---|---|
-| Official publication of the Indian Orthopaedic Association; clinical orthopaedics and basic research | "official publication of the Indian Orthopaedic Association, focusing on clinical orthopaedics and basic research" | https://link.springer.com/journal/43465/aims-and-scope (snippet of search result) | SNIPPET |
-| Exclusive publication only | "Articles are accepted only for exclusive publication in the Indian Journal of Orthopaedics." Previously published articles and articles under review in other peer-reviewed electronic venues are not accepted. | https://link.springer.com/journal/43465/aims-and-scope | SNIPPET |
-| Hybrid open access, CC BY licence | "hybrid open access title under a CC BY license" | (search result, Springer journal page; exact URL not confirmed) | SNIPPET |
-| ISSNs | eISSN 1998-3727; print ISSN 0019-5413 | (search result) | SNIPPET |
+| Official publication of the Indian Orthopaedic Association | "official publication of the Indian Orthopaedic Association, focusing on clinical orthopaedics and basic research" | https://link.springer.com/journal/43465/aims-and-scope | SNIPPET from an earlier search; the page itself is now a JS shell |
+| Exclusive publication | "Articles are accepted only for exclusive publication in the Indian Journal of Orthopaedics." | same | SNIPPET from an earlier search |
+| Access model | "hybrid open access title under a CC BY license" | Springer journal page (exact URL not confirmed) | SNIPPET |
+| ISSNs | eISSN 1998-3727; print ISSN 0019-5413 | search result | SNIPPET |
 
-## Item 11. Recent comparative studies in IJO (PubMed)
+## Item 11 style references (PubMed, from the earlier session)
 
-According to PubMed, the following records were retrieved. Searches: "Indian J Orthop"[Journal] AND hemiarthroplasty (55 hits total) and AND arthroplasty (553 hits total), 2024 onward, sorted by date. Only the records below were opened (metadata and abstract from PubMed). Full texts were not opened. Sample sizes are as stated in the PubMed abstracts.
+According to PubMed, these 2024-onward IJO records were retrieved. Abstracts only; full texts not opened.
 
-| Title | Year (print / epub) | Design, sample size | DOI | Relevance |
-|---|---|---|---|---|
-| Occurrence and Determinants of Periprosthetic Fractures of the Femur During Intraoperative and Post-operative Period in Patients Undergoing Hip Arthroplasty: A Prospective Cohort Study | 2026 (Oct; epub 2026-05-12) | Prospective cohort; 402 patients; 25 (6.2%) fractures; compares hemiarthroplasty and THA risk factors | [10.1007/s43465-026-01808-z](https://doi.org/10.1007/s43465-026-01808-z) | Arthroplasty, comparative in part. Not small. |
-| Are Outcomes of Insufficiency Mechanism Fractures of the Proximal Femur Different from Traumatic Injury Patterns? | 2026 (Sep; epub 2026-01-12) | Retrospective cohort; 41 insufficiency vs 37 traumatic fractures after propensity matching (from 5230 patients screened); nail, hemiarthroplasty and THA use compared | [10.1007/s43465-025-01671-4](https://doi.org/10.1007/s43465-025-01671-4) | Hip fracture, comparative, small matched groups. Closest to a prospective comparative study of this size. |
-| Predictive Value of Radiographs in Assessment of Post-Hemiarthroplasty Recovery Following Femoral Neck Fractures Amongst the Elderly | 2026 (Jun; epub 2025-07-23) | Cross-sectional observational; 71 patients; single cohort (no comparison arm) | [10.1007/s43465-025-01514-2](https://doi.org/10.1007/s43465-025-01514-2) | Hemiarthroplasty, small, but not comparative. |
+| Title | Year | Design, sample | DOI |
+|---|---|---|---|
+| Occurrence and Determinants of Periprosthetic Fractures of the Femur During Intraoperative and Post-operative Period in Patients Undergoing Hip Arthroplasty: A Prospective Cohort Study | 2026 | Prospective cohort; 402 patients; 25 fractures; compares hemiarthroplasty and THA | 10.1007/s43465-026-01808-z |
+| Are Outcomes of Insufficiency Mechanism Fractures of the Proximal Femur Different from Traumatic Injury Patterns? | 2026 | Retrospective cohort; 41 vs 37 after propensity matching | 10.1007/s43465-025-01671-4 |
+| Predictive Value of Radiographs in Assessment of Post-Hemiarthroplasty Recovery Following Femoral Neck Fractures Amongst the Elderly | 2026 | Cross-sectional; 71 patients; no comparison arm | 10.1007/s43465-025-01514-2 |
 
-Recommended for a style reference: the 71-patient and 41 vs 37 studies, both from the last 12 months. Full texts were not opened, so their reporting format (structure, reference style, ethics wording) is UNVERIFIED.
+Their reporting format (structure, reference style, ethics wording) is UNVERIFIED because the full texts were not opened.
 
-## Summary of what is still needed
+## Still needed
 
-1. Allow link.springer.com (and springer.com) in the session network settings, then re-run items 1 to 10 from https://link.springer.com/journal/43465/submission-guidelines.
-2. Alternatively, obtain the IJO "Instructions to Authors" PDF or a copy of the submission-system (editorial manager) guidelines from the IOA.
-3. Check the Springer journal metrics page for impact factor and indexing.
+1. A readable copy of https://link.springer.com/journal/43465/submission-guidelines (a JavaScript-capable browser session, or the page's text pasted in).
+2. The IOA "Instructions to Authors" document, or the editorial-system guidelines, if the journal provides one.
+3. The Springer journal metrics page for impact factor and indexing.
